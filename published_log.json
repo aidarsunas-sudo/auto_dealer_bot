@@ -20035,7 +20035,9 @@
   },
   "https://fem.encar.com/cars/detail/43157708": {
     "first_seen": "2026-11-17T08:40:37",
-    "posted_at": null
+    "posted_at": "2026-11-29T14:46:26",
+    "brand": "Hyundai",
+    "model": "Sonata"
   },
   "https://fem.encar.com/cars/detail/43155049": {
     "first_seen": "2026-11-17T08:40:37",

@@ -299,22 +299,88 @@ def _git(args: list, cwd: Path) -> subprocess.CompletedProcess:
 
 
 def push_snapshot(path: Path, repo: Path, log=logger) -> bool:
-    """Коммит ТОЛЬКО файла снимка и push в текущую ветку, если это main. Любая ошибка -> False + лог."""
-    branch = _git(["rev-parse", "--abbrev-ref", "HEAD"], repo).stdout.strip()
-    if branch != "main":
-        log.warning(f"encar_snapshot: --push только из ветки main (сейчас {branch!r}) — пропуск")
+    """Коммит ТОЛЬКО файла снимка и push в main, с самовосстановлением репозитория.
+
+    Инцидент 2026-11-28: прогон собрал снимок, но `pull --rebase` упал с
+    конфликтом — репозиторий застрял посреди rebase (detached HEAD + метки
+    конфликта), и каждый следующий --push молча пропускался («не main»).
+    Канал остался без снимка на 12+ часов, никакого уведомления не было.
+    Поэтому здесь:
+      1. перед работой — разбор прерванного rebase/merge и возврат на main;
+      2. снимок не менялся, но есть незапушенные коммиты (последствия застревания)
+         — дожимаем синхронизацию и push, а не молчаливый «успех»;
+      3. конфликт при синхронизации разрешается В ПОЛЬЗУ локального снимка
+         (он только что собран и всегда свежее удалённого) через merge -X ours;
+         конфликты в ДРУГИХ файлах не трогаем — отмена и ошибка (нужен разбор);
+      4. любая неудача — False (вызывающий код с --notify шлёт админу тревогу).
+    """
+    if not _recover_repo_state(repo, log):
         return False
     rel = str(path.resolve().relative_to(repo.resolve())).replace("\\", "/")
+    _git(["fetch", "origin"], repo)  # тихо: сбой сети здесь не фатален
     _git(["add", "--", rel], repo)
     if _git(["diff", "--cached", "--quiet", "--", rel], repo).returncode == 0:
-        log.info("encar_snapshot: снимок не изменился — коммит не нужен")
-        return True
-    steps = [["commit", "-m", "Снимок Encar [skip ci]", "--", rel], ["pull", "--rebase", "--autostash"], ["push"]]
-    for step in steps:
-        result = _git(step, repo)
+        ahead = _git(["rev-list", "--count", "origin/main..HEAD"], repo).stdout.strip()
+        if ahead == "0":
+            log.info("encar_snapshot: снимок не изменился — коммит не нужен")
+            return True
+        log.info(f"encar_snapshot: снимок не менялся, но есть незапушенные коммиты ({ahead}) — дожимаю push")
+    else:
+        result = _git(["commit", "-m", "Снимок Encar [skip ci]", "--", rel], repo)
         if result.returncode != 0:
-            log.error(f"encar_snapshot: git {step[0]} не удался: {(result.stderr or result.stdout).strip()[:300]}")
+            log.error(f"encar_snapshot: git commit не удался: {(result.stderr or result.stdout).strip()[:300]}")
             return False
+    result = _git(["pull", "--rebase", "--autostash"], repo)
+    if result.returncode != 0:
+        log.warning("encar_snapshot: pull --rebase не удался — разбираю конфликт в пользу свежего снимка")
+        _git(["rebase", "--abort"], repo)
+        result = _git(["pull", "--no-rebase", "--no-edit", "--strategy-option", "ours"], repo)
+        if result.returncode != 0:
+            # -X ours не спас: конфликт остался (обычно нетrivialная история).
+            # Берём наш снимок явно; чужие файлы не трогаем — если конфликт
+            # не в снимке, лучше честный отказ с тревогой, чем перетирание.
+            conflicted = [f for f in _git(["diff", "--name-only", "--diff-filter=U"], repo).stdout.split() if f]
+            others = [f for f in conflicted if f != rel]
+            if others:
+                _git(["merge", "--abort"], repo)
+                log.error(f"encar_snapshot: конфликт синхронизации не в снимке, а в {others} — "
+                          f"merge отменён, нужен ручной разбор")
+                return False
+            if conflicted:
+                _git(["checkout", "--ours", "--", rel], repo)
+                _git(["add", "--", rel], repo)
+                if _git(["commit", "--no-edit"], repo).returncode != 0:
+                    log.error("encar_snapshot: не удалось завершить merge после разрешения конфликта снимка")
+                    return False
+    if _git(["push"], repo).returncode != 0:
+        log.error("encar_snapshot: git push не удался — снимок остался только локально")
+        return False
+    return True
+
+
+def _recover_repo_state(repo: Path, log) -> bool:
+    """Разбор прерванного rebase/merge и возврат на main. Штатное состояние
+    автономной задачи: если прогон прервали (сон ноутбука) посреди pull
+    --rebase, репозиторий остаётся на detached HEAD, и без этого разбора
+    push_snapshot отказывался работать бессрочно."""
+    git_dir = _git(["rev-parse", "--git-dir"], repo).stdout.strip()
+    git_path = Path(git_dir)
+    if not git_path.is_absolute():
+        git_path = repo / git_path
+    for marker in ("rebase-merge", "rebase-apply"):
+        if (git_path / marker).exists():
+            log.warning(f"encar_snapshot: обнаружен прерванный rebase ({marker}) — откатываю")
+            _git(["rebase", "--abort"], repo)
+    if (git_path / "MERGE_HEAD").exists():
+        log.warning("encar_snapshot: обнаружен прерванный merge — откатываю")
+        _git(["merge", "--abort"], repo)
+    branch = _git(["rev-parse", "--abbrev-ref", "HEAD"], repo).stdout.strip()
+    if branch == "main":
+        return True
+    log.warning(f"encar_snapshot: репозиторий не на main ({branch!r}) — возвращаюсь на main")
+    if _git(["checkout", "main"], repo).returncode != 0:
+        log.error("encar_snapshot: не удалось вернуться на main — нужен ручной разбор git-состояния")
+        return False
     return True
 
 
@@ -357,6 +423,13 @@ def run(args, fetcher: Optional[Fetcher] = None, resolve_fn: Optional[Callable] 
     logger.info(f"encar_snapshot: записан {path} ({sum(len(t['lots']) for t in snapshot['targets'].values())} лотов, "
                 f"запросов {snapshot['request_count']})")
     if args.push and not push_snapshot(path, Path(__file__).resolve().parent, logger):
+        # Снимок собран, но не дошёл до репозитория: без него пайплайн через
+        # 36 ч замолкает, а задача при этом «успешна» снаружи — тревога обязана
+        # уйти админу сразу (инцидент 2026-11-28: тишина 6 суток).
+        if args.notify:
+            _warn_admin("⚠️ Encar снимок собран, но git push не удался — репозиторий застрял "
+                        "(конфликт/не-main). Пайплайн перестанет видеть Encar через ~36 ч. "
+                        "См. logs/encar_snapshot.log на компьютере владельца.", logger, notify_fn)
         return 4
     return 0
 

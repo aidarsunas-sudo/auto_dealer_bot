@@ -62,6 +62,84 @@ def fetcher(handler, **kw):
     return es.Fetcher(FakeSession(handler), sleep=sleeps.append, pause=kw.pop("pause", 5), **kw), sleeps
 
 
+def run_push_resilience_checks(results):
+    """push_snapshot: инцидент 28.11 — rebase-конфликт оставлял репозиторий на
+    detached HEAD и --push молча пропускался, канал сдыхал через 36 ч. Проверка
+    на временном origin (локально, без сети): штатный push, разбор конфликта
+    в пользу свежего снимка и разбор застрявшего rebase с незапушенным коммитом."""
+    import os
+    import shutil
+    import subprocess
+
+    def g(args, cwd):
+        return subprocess.run(["git"] + args, cwd=str(cwd), capture_output=True, text=True,
+                              encoding="utf-8", errors="replace")
+
+    def snap_write(work, marker):
+        snap = work / "data" / "encar_snapshot.json"
+        snap.parent.mkdir(parents=True, exist_ok=True)
+        snap.write_text(json.dumps({"marker": marker}), encoding="utf-8")
+        return snap
+
+    tmp = Path(tempfile.mkdtemp(prefix="encar_push_"))
+    try:
+        origin, work, other = tmp / "origin.git", tmp / "work", tmp / "other"
+        g(["init", "--bare", "--quiet", "--initial-branch=main", str(origin)], tmp)
+        g(["clone", "--quiet", str(origin), str(work)], tmp)
+        g(["config", "user.email", "t@t"], work)
+        g(["config", "user.name", "t"], work)
+        snap = snap_write(work, "v1")
+        g(["add", "data/encar_snapshot.json"], work)
+        g(["commit", "--quiet", "-m", "init"], work)
+        g(["push", "--quiet", "-u", "origin", "main"], work)
+
+        snap_write(work, "v2")
+        results.append(_check("push_snapshot: штатный коммит+push", es.push_snapshot(snap, work)))
+        results.append(_check("push_snapshot: origin получил v2",
+                              "v2" in g(["show", "origin/main:data/encar_snapshot.json"], work).stdout))
+
+        g(["clone", "--quiet", str(origin), str(other)], tmp)
+        g(["config", "user.email", "t@t"], other)
+        g(["config", "user.name", "t"], other)
+        snap_write(other, "v3-origin")
+        g(["add", "data/encar_snapshot.json"], other)
+        g(["commit", "--quiet", "-m", "origin v3"], other)
+        g(["push", "--quiet"], other)
+        snap_write(work, "v4-local")
+        results.append(_check("push_snapshot: конфликт rebase разобран, push прошёл",
+                              es.push_snapshot(snap, work)))
+        results.append(_check("push_snapshot: при конфликте в origin ушёл свежий v4-local",
+                              "v4-local" in g(["show", "origin/main:data/encar_snapshot.json"], work).stdout))
+        results.append(_check("push_snapshot: после разбора репозиторий на main без хвостов rebase",
+                              g(["rev-parse", "--abbrev-ref", "HEAD"], work).stdout.strip() == "main"
+                              and not (work / ".git" / "rebase-merge").exists()))
+
+        g(["pull", "--quiet"], other)  # other отстал: сначала синхронизируем, иначе push v5 отклонён
+        snap_write(other, "v5-origin")
+        g(["add", "data/encar_snapshot.json"], other)
+        g(["commit", "--quiet", "-m", "origin v5"], other)
+        g(["push", "--quiet"], other)
+        snap_write(work, "v6-local")
+        g(["add", "data/encar_snapshot.json"], work)
+        g(["commit", "--quiet", "-m", "local v6"], work)
+        g(["pull", "--rebase"], work)  # упадёт с конфликтом и остановится посередине
+        results.append(_check("push_snapshot: модель застрявшего rebase воспроизведена",
+                              g(["rev-parse", "--abbrev-ref", "HEAD"], work).stdout.strip() != "main"))
+        results.append(_check("push_snapshot: застрявший rebase разобран, v6 в origin",
+                              es.push_snapshot(snap, work)
+                              and "v6-local" in g(["show", "origin/main:data/encar_snapshot.json"], work).stdout))
+        results.append(_check("push_snapshot: после разбора рабочее дерево чисто и на main",
+                              g(["status", "--porcelain"], work).stdout.strip() == ""
+                              and g(["rev-parse", "--abbrev-ref", "HEAD"], work).stdout.strip() == "main"))
+
+        results.append(_check("push_snapshot: без изменений — молчаливый успех", es.push_snapshot(snap, work)))
+    finally:
+        def _unro(func, path, _exc):
+            os.chmod(path, 0o666)
+            func(path)
+        shutil.rmtree(tmp, onexc=_unro)
+
+
 def run():
     results = []
     # ── строка поиска ─────────────────────────────────────────────────────
@@ -207,6 +285,8 @@ def run():
         config.ENCAR_SOURCE, config.ENCAR_SNAPSHOT_PATH = saved_cfg
         encar_scraper.requests.get = saved_get
     results.append(_check("по умолчанию ENCAR_SOURCE = api (прежнее поведение не изменено)", config.ENCAR_SOURCE == "api"))
+
+    run_push_resilience_checks(results)
 
     bad = results.count(False)
     print(f"\ntest_encar_snapshot: {len(results) - bad} OK / {bad} FAIL")

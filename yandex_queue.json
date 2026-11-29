@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "car": {
+      "brand": "Kia",
+      "model": "K5",
+      "trim": "2.0",
+      "external_id": "43156061",
+      "year": 2023,
+      "month": 6,
+      "mileage_km": 36029,
+      "cc": 1999,
+      "hp": 160,
+      "fuel_code": "petrol",
+      "price": 26900000,
+      "specs": "1999 см³, 160 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43156061",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4314/43147062_027.jpg",
+        "https://ci.encar.com/carpicture04/pic4314/43147062_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4314/43147062_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4314/43147062_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "added_at": "2026-11-29T10:13:40.085653"
+  }
+]

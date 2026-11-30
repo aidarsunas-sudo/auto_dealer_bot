@@ -147,6 +147,92 @@ SPECS = [
         source="The Korea Herald (2.0 GDe, 144 л.с.) + reinwell.kz (двигатель QM6 2.0 GDe)",
     ),
 
+    # ─── BMW X3 (G01) 2022-2023 (для мульти-отчёта x3_a4_a5_maserati) ────────
+    ModelSpec(
+        match=("x3", "20i"),
+        cc=1998, hp=184, fuel="petrol",
+        label="BMW X3 xDrive20i (G01)",
+        source="carnoon.co.kr — X3, официальный дилерский каталог (та же установка, что X4 20i)",
+    ),
+    ModelSpec(
+        match=("x3", "30i"),
+        cc=1998, hp=252, fuel="petrol",
+        label="BMW X3 xDrive30i (G01)",
+        source="carnoon.co.kr — X3, официальный дилерский каталог (та же установка, что X4 30i)",
+    ),
+    ModelSpec(
+        match=("x3", "30d"),
+        cc=2993, hp=286, fuel="diesel",
+        label="BMW X3 xDrive30d (G01)",
+        source="carnoon.co.kr — X3, официальный дилерский каталог (та же установка, что X5/X6 30d)",
+    ),
+
+    # ─── BMW 3 Series (G20) xDrive седан 2022-2023 (для мульти-отчёта) ────────
+    ModelSpec(
+        match=("3 series", "320i"),
+        cc=1998, hp=184, fuel="petrol",
+        label="BMW 320i (G20)",
+        source="carnoon.co.kr — 3 Series (G20), официальный дилерский каталог (B48, как X3/X4 20i)",
+    ),
+    ModelSpec(
+        match=("3 series", "330i"),
+        cc=1998, hp=258, fuel="petrol",
+        label="BMW 330i xDrive (G20)",
+        source="carnoon.co.kr — 3 Series (G20), официальный дилерский каталог",
+    ),
+    ModelSpec(
+        match=("3 series", "320d"),
+        cc=1995, hp=190, fuel="diesel",
+        label="BMW 320d xDrive (G20)",
+        source="carnoon.co.kr — 3 Series (G20), официальный дилерский каталог (B47)",
+    ),
+    ModelSpec(
+        match=("3 series", "m340i"),
+        cc=2998, hp=374, fuel="petrol",
+        label="BMW M340i xDrive (G20)",
+        source="carnoon.co.kr — 3 Series (G20), официальный дилерский каталог (B58)",
+    ),
+
+    # ─── Audi A4 / A5 quattro 2022-2023 (для мульти-отчёта) ──────────────────
+    ModelSpec(
+        match=("a4", "40 tdi"),
+        cc=1968, hp=204, fuel="diesel",
+        label="Audi A4 40 TDI quattro",
+        source="carnoon.co.kr — A4 (B9), официальный дилерский каталог",
+    ),
+    ModelSpec(
+        match=("a4", "45 tfsi"),
+        cc=1984, hp=265, fuel="petrol",
+        label="Audi A4 45 TFSI quattro",
+        source="carnoon.co.kr — A4 (B9), официальный дилерский каталог",
+    ),
+    ModelSpec(
+        match=("a5", "40 tdi"),
+        cc=1968, hp=204, fuel="diesel",
+        label="Audi A5 40 TDI quattro",
+        source="carnoon.co.kr — A5 (B9), официальный дилерский каталог",
+    ),
+    ModelSpec(
+        match=("a5", "45 tfsi"),
+        cc=1984, hp=265, fuel="petrol",
+        label="Audi A5 45 TFSI quattro",
+        source="carnoon.co.kr — A5 (B9), официальный дилерский каталог",
+    ),
+
+    # ─── Maserati Ghibli Q4 / Levante (для мульти-отчёта; только полный привод)
+    ModelSpec(
+        match=("ghibli", "q4"),
+        cc=2979, hp=430, fuel="petrol",
+        label="Maserati Ghibli S Q4",
+        source="maserati.com — Ghibli S Q4 (V6 3.0, 430 л.с., AWD)",
+    ),
+    ModelSpec(
+        match=("levante",),
+        cc=2979, hp=350, fuel="petrol",
+        label="Maserati Levante 3.0 V6 (все — полный привод Q4)",
+        source="maserati.com — Levante (V6 3.0, 350 л.с., AWD)",
+    ),
+
     # ─── Kia Sportage (NQ5, 5-е поколение, 2021.07~) ───────────────────────
     # Внимание: три силовые установки при (почти) одном модельном ряде —
     # смотри по наличию "디젤"/"가솔린"/"하이브리드"/"터보" в названии.
@@ -981,6 +1067,14 @@ SPECS = [
         cc=2967, hp=231, fuel='diesel',
         label='Audi A6 (C8) 45 TDI quattro (3.0 V6 TDI)',
         source='danawa.com — офиц. запуск Audi Korea апрель 2020: 3.0L V6 TDI, 231 л.с., 8-ст. типтроник, quattro',
+    ),
+
+    # ─── BMW 320d xDrive (добавлено через add_model.py) ─────────────────────────
+    ModelSpec(
+        match=('320d', 'xdrive'),
+        cc=1995, hp=190, fuel='diesel',
+        label='BMW 320d xDrive (G20)',
+        source='bmw.co.kr / encar.com lot 42955604 (1995 cc, 190 hp)',
     ),
     # --- Добавляй новые модели ниже по этому же образцу ---
 ]

@@ -302,7 +302,7 @@
       "manufacturer_ko": "아우디",
       "model_group": "A4"
     },
-    "resolved_at": "2026-07-06T12:35:42"
+    "resolved_at": "2026-11-29T15:59:13.332090+00:00"
   },
   "charancha:Audi:A4": {
     "result": {
@@ -972,5 +972,60 @@
   "kbchachacha:BMW:X5": {
     "result": null,
     "resolved_at": "2026-11-11T16:16:39"
+  },
+  "encar:BMW:3 Series": {
+    "result": {
+      "car_type": "A",
+      "manufacturer_ko": "BMW",
+      "model_group": "3 Series"
+    },
+    "resolved_at": "2026-11-29T15:59:13.331201+00:00"
+  },
+  "charancha:BMW:3 Series": {
+    "result": {
+      "makerCode": "001",
+      "modelCode": "0004"
+    },
+    "resolved_at": "2026-11-24T08:25:33.093301+00:00"
+  },
+  "kbchachacha:BMW:3 Series": {
+    "result": null,
+    "resolved_at": "2026-11-24T11:22:04"
+  },
+  "encar:Audi:A5": {
+    "result": {
+      "car_type": "A",
+      "manufacturer_ko": "아우디",
+      "model_group": "A5"
+    },
+    "resolved_at": "2026-11-29T15:59:13.332098+00:00"
+  },
+  "encar:Maserati:Ghibli": {
+    "result": {
+      "car_type": "A",
+      "manufacturer_ko": "마세라티",
+      "model_group": "Ghibli"
+    },
+    "resolved_at": "2026-11-29T15:59:13.332102+00:00"
+  },
+  "encar:Maserati:Levante": {
+    "result": {
+      "car_type": "A",
+      "manufacturer_ko": "마세라티",
+      "model_group": "Levante"
+    },
+    "resolved_at": "2026-11-29T15:59:13.332107+00:00"
+  },
+  "kbchachacha:Audi:A5": {
+    "result": null,
+    "resolved_at": "2026-11-29T19:05:57"
+  },
+  "kbchachacha:Maserati:Ghibli": {
+    "result": null,
+    "resolved_at": "2026-11-29T19:06:22"
+  },
+  "kbchachacha:Maserati:Levante": {
+    "result": null,
+    "resolved_at": "2026-11-29T19:06:48"
   }
 }

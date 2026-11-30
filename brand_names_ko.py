@@ -25,6 +25,7 @@ BRAND_KO = {
     "genesis": "제네시스",
     "chevrolet": "쉐보레(GM대우)",
     "peugeot": "푸조",
+    "maserati": "마세라티",
 }
 
 
@@ -99,6 +100,9 @@ MODEL_KO = {
     "trax": "트랙스",
     "avante": "아반떼",
     "seltos": "셀토스",
+    "3 series": "3시리즈",
+    "ghibli": "기블리",
+    "levante": "레반떼",
 }
 
 
@@ -125,6 +129,7 @@ TRIM_RU = {
     "익스클루시브": "Exclusive",
     "프리미엄": "Premium",
     "프레스티지": "Prestige",
+    "스포츠": "Sport",
 }
 
 _HANGUL_WORD_RE = None

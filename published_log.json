@@ -20197,7 +20197,9 @@
   },
   "https://fem.encar.com/cars/detail/43188594": {
     "first_seen": "2026-11-29T10:07:53",
-    "posted_at": null
+    "posted_at": "2026-12-02T09:56:59",
+    "brand": "Kia",
+    "model": "K3"
   },
   "https://fem.encar.com/cars/detail/43186624": {
     "first_seen": "2026-11-29T10:07:53",
@@ -20289,7 +20291,9 @@
   },
   "https://fem.encar.com/cars/detail/43193511": {
     "first_seen": "2026-11-29T10:07:53",
-    "posted_at": null
+    "posted_at": "2026-12-02T09:57:16",
+    "brand": "Kia",
+    "model": "K5"
   },
   "https://fem.encar.com/cars/detail/43211086": {
     "first_seen": "2026-11-29T10:07:53",
@@ -20749,6 +20753,182 @@
   },
   "https://www.charancha.com/cars/01a22f0e-29ea-7303-af1a-124c256a3c0a": {
     "first_seen": "2026-12-01T08:26:12",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43259134": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43253767": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43102253": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43095490": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43254312": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43251436": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43252928": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43270188": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43270180": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43257090": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43253316": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43255677": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://www.charancha.com/cars/01a23540-ccd0-7005-9bd4-45538f88afa4": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43254246": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43247173": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43247151": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43263897": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43263377": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43259042": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43257044": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43256647": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43255085": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43266308": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43250416": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43241952": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43252435": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43242206": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43270546": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43270067": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43261424": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43252627": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43252621": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43260081": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://www.charancha.com/cars/01a23477-8396-7acd-ba8d-3d9051d7c3fd": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43252760": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43251631": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43251998": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43250692": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43267861": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43250366": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43250469": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://www.charancha.com/cars/01a23514-67c3-75db-a482-c9b28cc3855a": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43267453": {
+    "first_seen": "2026-12-02T09:56:34",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43254767": {
+    "first_seen": "2026-12-02T09:56:34",
     "posted_at": null
   }
 }

@@ -1,32 +1,6 @@
 [
   {
     "car": {
-      "brand": "Hyundai",
-      "model": "Sonata",
-      "trim": "2.0",
-      "external_id": "43157708",
-      "year": 2023,
-      "month": 9,
-      "mileage_km": 30894,
-      "cc": 1999,
-      "hp": 160,
-      "fuel_code": "petrol",
-      "price": 24200000,
-      "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43157708",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4315/43155049_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4315/43155049_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4315/43155049_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4315/43155049_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-11-29T14:46:26.402422"
-  },
-  {
-    "car": {
       "brand": "Kia",
       "model": "K3",
       "trim": "1.6",

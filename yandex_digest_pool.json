@@ -4,84 +4,6 @@
       "brand": "Kia",
       "model": "K3",
       "trim": "1.6",
-      "external_id": "43155541",
-      "year": 2022,
-      "month": 4,
-      "mileage_km": 32274,
-      "cc": 1598,
-      "hp": 123,
-      "fuel_code": "petrol",
-      "price": 16100000,
-      "specs": "1598 см³, 123 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43155541",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4315/43155541_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4315/43155541_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4315/43155541_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4315/43155541_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "published_at": "2026-11-29T10:11:52.140229"
-  },
-  {
-    "car": {
-      "brand": "Kia",
-      "model": "K5",
-      "trim": "2.0",
-      "external_id": "43156061",
-      "year": 2023,
-      "month": 6,
-      "mileage_km": 36029,
-      "cc": 1999,
-      "hp": 160,
-      "fuel_code": "petrol",
-      "price": 26900000,
-      "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43156061",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture04/pic4314/43147062_027.jpg",
-        "https://ci.encar.com/carpicture04/pic4314/43147062_003.jpg",
-        "https://ci.encar.com/carpicture04/pic4314/43147062_004.jpg",
-        "https://ci.encar.com/carpicture04/pic4314/43147062_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "published_at": "2026-11-29T10:13:40.086121"
-  },
-  {
-    "car": {
-      "brand": "Hyundai",
-      "model": "Sonata",
-      "trim": "2.0",
-      "external_id": "43157708",
-      "year": 2023,
-      "month": 9,
-      "mileage_km": 30894,
-      "cc": 1999,
-      "hp": 160,
-      "fuel_code": "petrol",
-      "price": 24200000,
-      "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43157708",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4315/43155049_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4315/43155049_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4315/43155049_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4315/43155049_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "published_at": "2026-11-29T14:46:26.402936"
-  },
-  {
-    "car": {
-      "brand": "Kia",
-      "model": "K3",
-      "trim": "1.6",
       "external_id": "43188594",
       "year": 2023,
       "month": 10,
@@ -128,5 +50,57 @@
       "transmission": "오토"
     },
     "published_at": "2026-12-02T09:57:16.326395"
+  },
+  {
+    "car": {
+      "brand": "Hyundai",
+      "model": "Sonata",
+      "trim": "2.0",
+      "external_id": "43197394",
+      "year": 2022,
+      "month": 4,
+      "mileage_km": 38803,
+      "cc": 1999,
+      "hp": 160,
+      "fuel_code": "petrol",
+      "price": 22600000,
+      "specs": "1999 см³, 160 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43197394",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4319/43197394_027.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43197394_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43197394_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43197394_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "published_at": "2026-12-05T15:03:51.799835"
+  },
+  {
+    "car": {
+      "brand": "Kia",
+      "model": "K5",
+      "trim": "2.0",
+      "external_id": "43220558",
+      "year": 2023,
+      "month": 9,
+      "mileage_km": 17588,
+      "cc": 1999,
+      "hp": 160,
+      "fuel_code": "petrol",
+      "price": 24000000,
+      "specs": "1999 см³, 160 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43220558",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture01/pic4321/43216292_001.jpg",
+        "https://ci.encar.com/carpicture01/pic4321/43216292_003.jpg",
+        "https://ci.encar.com/carpicture01/pic4321/43216292_004.jpg",
+        "https://ci.encar.com/carpicture01/pic4321/43216292_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "published_at": "2026-12-05T15:04:37.392130"
   }
 ]

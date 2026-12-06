@@ -128,31 +128,5 @@
       "transmission": "오토"
     },
     "added_at": "2026-12-05T23:45:29.880880"
-  },
-  {
-    "car": {
-      "brand": "Peugeot",
-      "model": "3008",
-      "trim": "1.2 Pure Tech GT",
-      "external_id": "43267453",
-      "year": 2022,
-      "month": 9,
-      "mileage_km": 37597,
-      "cc": 1499,
-      "hp": 130,
-      "fuel_code": "diesel",
-      "price": 24900000,
-      "specs": "1499 см³, 130 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43267453",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4325/43254767_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43254767_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43254767_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43254767_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-05T23:46:01.372135"
   }
 ]

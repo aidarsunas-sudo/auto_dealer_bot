@@ -1,5 +1,5 @@
 {
-  "last_sent_at": "2026-12-06T23:50:27.976694",
+  "last_sent_at": "2026-12-09T08:55:34.658907",
   "history": [
     {
       "brand": "Kia",
@@ -270,6 +270,11 @@
       "brand": "Peugeot",
       "model": "3008",
       "sent_at": "2026-12-06T23:50:27.976694"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Trax",
+      "sent_at": "2026-12-09T08:55:34.658907"
     }
   ]
 }

@@ -102,31 +102,5 @@
       "transmission": "오토"
     },
     "added_at": "2026-12-05T15:04:37.391638"
-  },
-  {
-    "car": {
-      "brand": "Chevrolet",
-      "model": "Trax",
-      "trim": "1.2 RS",
-      "external_id": "43198631",
-      "year": 2023,
-      "month": 10,
-      "mileage_km": 11236,
-      "cc": 1198,
-      "hp": 139,
-      "fuel_code": "petrol",
-      "price": 21400000,
-      "specs": "1198 см³, 139 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43198631",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture08/pic4318/43182744_001.jpg",
-        "https://ci.encar.com/carpicture08/pic4318/43182744_003.jpg",
-        "https://ci.encar.com/carpicture08/pic4318/43182744_004.jpg",
-        "https://ci.encar.com/carpicture08/pic4318/43182744_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-05T23:45:29.880880"
   }
 ]

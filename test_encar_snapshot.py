@@ -140,6 +140,72 @@ def run_push_resilience_checks(results):
         shutil.rmtree(tmp, onexc=_unro)
 
 
+def run_resume_checks(results):
+    """Возобновление прерванного сбора: обрыв после K целей -> чекпоинт -> следующий
+    запуск продолжает с места обрыва (сон ноутбука/обрыв VPN раньше обнуляли весь
+    прогон, а 12-часовой гейт не давал перезапуститься). Возобновление обходит гейт,
+    --force и смена списка целей сбрасывают чекпоинт, после успеха чекпоинт стирается."""
+    import shutil
+    from target_model_resolver import load_target_models
+
+    tmp = Path(tempfile.mkdtemp(prefix="encar_resume_"))
+    try:
+        out = tmp / "data" / "encar_snapshot.json"
+        out.parent.mkdir(parents=True)
+        def args(**kw):
+            base = dict(force=False, push=False, notify=False, dry_run=False,
+                        models=None, output=str(out))
+            base.update(kw)
+            return SimpleNamespace(**base)
+        resolve = lambda t: CODES
+        total_targets = len(load_target_models())
+
+        class SeqFetcher:
+            def __init__(self, kill_after=10 ** 9):
+                self.requests_made = 0
+                self.kill_after = kill_after
+            def get_list(self, action):
+                self.requests_made += 1
+                if self.requests_made > self.kill_after:
+                    raise es.SnapshotBlocked("симуляция: процесс убит (сон/обрыв сети)")
+                return {"count": 1, "results": [item(self.requests_made)]}
+
+        code1 = es.run(args(), fetcher=SeqFetcher(kill_after=3), resolve_fn=resolve, now=NOW)
+        progress = es.load_progress(out, now=NOW)
+        results.append(_check("обрыв после 3 целей: код 2, чекпоинт с 3 целями",
+                              code1 == 2 and progress is not None and len(progress["targets"]) == 3))
+
+        code2 = es.run(args(), fetcher=SeqFetcher(), resolve_fn=resolve, now=NOW)
+        final = json.loads(out.read_text(encoding="utf-8"))
+        results.append(_check("возобновление: 12-ч гейт обойдён, сбор завершён (код 0)", code2 == 0))
+        results.append(_check("возобновление: в снимке все цели, дособраны только недостающие",
+                              len(final["targets"]) == total_targets
+                              and final["request_count"] == total_targets - 3))
+        results.append(_check("после успеха чекпоинт очищен", not es._progress_path(out).exists()))
+
+        es.run(args(force=True), fetcher=SeqFetcher(kill_after=1), resolve_fn=resolve, now=NOW)
+        checkpoint = es.load_progress(out, now=NOW)
+        results.append(_check("чекпоинт снова создан (обрыв после 1 цели)",
+                              checkpoint is not None and len(checkpoint["targets"]) == 1))
+        code4 = es.run(args(force=True), fetcher=SeqFetcher(), resolve_fn=resolve, now=NOW)
+        final4 = json.loads(out.read_text(encoding="utf-8"))
+        results.append(_check("--force: чекпоинт сброшен, собрано всё с нуля",
+                              code4 == 0 and len(final4["targets"]) == total_targets
+                              and final4["request_count"] == total_targets))
+
+        stale = {"started_at": (NOW - timedelta(hours=25)).isoformat(timespec="seconds"),
+                 "target_keys": [], "targets": {"фantom": {}}}
+        es._write_atomic(es._progress_path(out), stale)
+        results.append(_check("чекпоинт старше ENCAR_SNAPSHOT_RESUME_HOURS не возобновляется",
+                              es.load_progress(out) is None))
+
+        es.run(args(), fetcher=SeqFetcher(), resolve_fn=resolve, now=NOW)
+        code6 = es.run(args(), fetcher=SeqFetcher(), resolve_fn=resolve, now=NOW)
+        results.append(_check("гейт 12 ч по-прежнему блокирует повторный запуск без чекпоинта", code6 == 3))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def run():
     results = []
     # ── строка поиска ─────────────────────────────────────────────────────
@@ -287,6 +353,7 @@ def run():
     results.append(_check("по умолчанию ENCAR_SOURCE = api (прежнее поведение не изменено)", config.ENCAR_SOURCE == "api"))
 
     run_push_resilience_checks(results)
+    run_resume_checks(results)
 
     bad = results.count(False)
     print(f"\ntest_encar_snapshot: {len(results) - bad} OK / {bad} FAIL")

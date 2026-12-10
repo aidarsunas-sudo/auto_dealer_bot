@@ -180,6 +180,11 @@ ENCAR_SNAPSHOT_MAX_AGE_HOURS: float = float(os.getenv("ENCAR_SNAPSHOT_MAX_AGE_HO
 ENCAR_SNAPSHOT_MIN_INTERVAL_HOURS: float = float(os.getenv("ENCAR_SNAPSHOT_MIN_INTERVAL_HOURS", "12"))
 ENCAR_SNAPSHOT_PAUSE_SEC: float = float(os.getenv("ENCAR_SNAPSHOT_PAUSE_SEC", "7"))
 ENCAR_SNAPSHOT_MAX_REQUESTS: int = int(os.getenv("ENCAR_SNAPSHOT_MAX_REQUESTS", "150"))
+# Возобновление прерванного сбора: чекпоинт (собранные цели) живёт N часов — за это
+# время следующий запуск продолжит с места обрыва (сон ноутбука/обрыв VPN обнуляли
+# весь прогон, а 12-часовой гейт не давал перезапуститься — инциденты 2026-11/12).
+# При возобновлении интервал 12 ч не применяется (это продолжение, а не новый сбор).
+ENCAR_SNAPSHOT_RESUME_HOURS: float = float(os.getenv("ENCAR_SNAPSHOT_RESUME_HOURS", "24"))
 
 # --- build_video.py (ролик по лоту: publish_lot.py) ---
 # Папка готовых роликов (в .gitignore): output/<lot_id>.mp4

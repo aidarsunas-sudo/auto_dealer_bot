@@ -102,5 +102,6 @@ avante_monitor/__pycache__/
 
 # Локальные файлы сборщика снимка Encar (encar_snapshot.py): состояние запусков и лог — только на компьютере владельца
 data/encar_snapshot_state.json
+data/encar_snapshot_progress.json
 logs/encar_snapshot.log
 data/cbr_rates_cache.json

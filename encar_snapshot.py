@@ -52,6 +52,7 @@ MIN_SPLIT_KM = 3000         # диапазон пробега уже не дел
 MAX_PHOTOS_STORED = 12      # фото на лот в снимке (посту хватает 10)
 SNAPSHOT_VERSION = 1
 STATE_SUFFIX = "_state.json"
+PROGRESS_SUFFIX = "_progress.json"   # чекпоинт прерванного сбора (возобновление, см. config.ENCAR_SNAPSHOT_RESUME_HOURS)
 _NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
 
@@ -164,13 +165,24 @@ def target_key(target: dict) -> str:
 
 
 def build_snapshot(targets: list, fetcher: Fetcher, resolve_fn: Callable, log=logger,
-                   normalize_fn: Optional[Callable] = None) -> dict:
-    """Последовательно обходит цели. Любая SnapshotBlocked прерывает сбор целиком (исключение уходит наверх)."""
+                   normalize_fn: Optional[Callable] = None,
+                   resume_targets: Optional[dict] = None,
+                   on_progress: Optional[Callable[[dict], None]] = None) -> dict:
+    """Последовательно обходит цели. Любая SnapshotBlocked прерывает сбор (исключение уходит наверх).
+
+    resume_targets — цели, собранные до прерывания (чекпоинт): пропускаются, в итоговый
+    снимок входят как есть. on_progress — вызывается после КАЖДОЙ собранной цели с
+    частичным снимком: записывает чекпоинт, чтобы обрыв (сон/сеть) не обнулял прогон.
+    """
     if normalize_fn is None:
         from encar_scraper import filter_and_normalize as normalize_fn
     snapshot = {"version": SNAPSHOT_VERSION, "generated_at": _now().isoformat(timespec="seconds"),
-                "source": "car.encar.com/list/car (HTML)", "targets": {}}
+                "source": "car.encar.com/list/car (HTML)", "targets": dict(resume_targets or {})}
     for target in targets:
+        key = target_key(target)
+        if key in snapshot["targets"]:
+            log.info(f"encar_snapshot: {target['brand']} {target['model']} уже в чекпоинте — пропуск")
+            continue
         codes = resolve_fn(target)
         if codes is None:
             log.warning(f"encar_snapshot: коды Encar для {target['brand']} {target['model']} не найдены — пропуск")
@@ -179,10 +191,12 @@ def build_snapshot(targets: list, fetcher: Fetcher, resolve_fn: Callable, log=lo
         lots = normalize_fn(raw, target)
         for lot in lots:
             lot["photos"] = list(lot.get("photos") or [])[:MAX_PHOTOS_STORED]
-        snapshot["targets"][target_key(target)] = {"brand": target["brand"], "model": target["model"],
-                                                   "found_raw": len(raw), "truncated": truncated, "lots": lots}
+        snapshot["targets"][key] = {"brand": target["brand"], "model": target["model"],
+                                    "found_raw": len(raw), "truncated": truncated, "lots": lots}
         log.info(f"encar_snapshot: {target['brand']} {target['model']}: {len(raw)} объявлений -> {len(lots)} лотов "
                  f"(запросов всего {fetcher.requests_made})")
+        if on_progress:
+            on_progress(snapshot)
     snapshot["request_count"] = fetcher.requests_made
     return snapshot
 
@@ -208,6 +222,46 @@ def save_state(path: Path, **fields) -> None:
     state = load_state(path)
     state.update(fields)
     _write_atomic(_state_path(path), state)
+
+
+def _progress_path(path: Path) -> Path:
+    return path.with_name(path.stem + PROGRESS_SUFFIX)
+
+
+def load_progress(path: Path, log=logger, now: Optional[datetime] = None) -> Optional[dict]:
+    """Чекпоинт прерванного сбора: собранные к моменту обрыва цели. None — возобновлять нечего
+    (нет файла, он старше config.ENCAR_SNAPSHOT_RESUME_HOURS или битый). now — как в run(): для
+    тестов фиксируется, в бою — реальное время."""
+    try:
+        data = json.loads(_progress_path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    try:
+        started = datetime.fromisoformat(data.get("started_at", ""))
+        age_hours = ((now or _now()) - started).total_seconds() / 3600
+    except (TypeError, ValueError):
+        return None
+    if age_hours > config.ENCAR_SNAPSHOT_RESUME_HOURS:
+        log.info(f"encar_snapshot: чекпоинт сборки старше {config.ENCAR_SNAPSHOT_RESUME_HOURS:.0f} ч — начинаю с нуля")
+        return None
+    if not isinstance(data.get("targets"), dict):
+        return None
+    return data
+
+
+def save_progress(path: Path, snapshot: dict, target_keys: list, started_at: str) -> None:
+    """Перезаписывает чекпоинт частичным снимком (атомарно). started_at — время начала
+    ИСХОДНОГО прогона: по нему load_progress решает, жив ли чекпоинт."""
+    payload = {"version": SNAPSHOT_VERSION, "started_at": started_at,
+               "target_keys": target_keys, "targets": snapshot["targets"]}
+    _write_atomic(_progress_path(path), payload)
+
+
+def clear_progress(path: Path) -> None:
+    try:
+        _progress_path(path).unlink()
+    except OSError:
+        pass
 
 
 def _write_atomic(path: Path, data: dict) -> None:
@@ -387,7 +441,12 @@ def _recover_repo_state(repo: Path, log) -> bool:
 def run(args, fetcher: Optional[Fetcher] = None, resolve_fn: Optional[Callable] = None, notify_fn: Optional[Callable] = None,
         now: Optional[datetime] = None) -> int:
     path = Path(args.output or config.ENCAR_SNAPSHOT_PATH)
-    left = None if args.force else too_early(path, now)
+    # Чекпоинт прерванного сбора: сон ноутбука/обрыв VPN убивали прогон посреди
+    # работы, а 12-часовой гейт не давал перезапуститься — снимки не собирались
+    # неделями (инциденты 2026-11…12). Живой чекпоинт = возобновление с места
+    # обрыва, и интервал 12 ч на него не распространяется (продолжение, не новый сбор).
+    progress = None if (args.force or args.dry_run) else load_progress(path, logger, now)
+    left = None if (args.force or progress is not None) else too_early(path, now)
     if left is not None:
         logger.info(f"encar_snapshot: рано — следующий запуск через {left:.1f} ч (--force отменяет проверку)")
         return 3
@@ -397,6 +456,14 @@ def run(args, fetcher: Optional[Fetcher] = None, resolve_fn: Optional[Callable] 
     if args.models:
         wanted = {m.lower() for m in args.models}
         targets = [t for t in targets if f"{t['brand']} {t['model']}".lower() in wanted]
+    if progress is not None:
+        want_keys = {target_key(t) for t in targets}
+        if want_keys != set(progress.get("target_keys") or []):
+            logger.warning("encar_snapshot: список целей изменился с момента чекпоинта — чекпоинт сброшен")
+            progress = None
+        else:
+            logger.info(f"encar_snapshot: возобновление прерванного сбора — в чекпоинте {len(progress['targets'])} "
+                        f"целей (старт {progress['started_at']}), интервал 12 ч не применяется")
     if resolve_fn is None:
         import encar_scraper
         from target_model_resolver import resolve
@@ -404,11 +471,20 @@ def run(args, fetcher: Optional[Fetcher] = None, resolve_fn: Optional[Callable] 
     fetcher = fetcher or Fetcher()
 
     save_state(path, last_attempt_at=(now or _now()).isoformat(timespec="seconds"))
+    started_at = (progress or {}).get("started_at") or (now or _now()).isoformat(timespec="seconds")
+    target_keys = [target_key(t) for t in targets]
+
+    def _flush(snapshot: dict) -> None:
+        save_progress(path, snapshot, target_keys, started_at)
+
     try:
-        snapshot = build_snapshot(targets, fetcher, resolve_fn, logger)
+        snapshot = build_snapshot(targets, fetcher, resolve_fn, logger,
+                                  resume_targets=(progress or {}).get("targets"),
+                                  on_progress=_flush)
     except SnapshotBlocked as error:
         message = (f"⚠️ Encar снимок: сбор остановлен — {error}. Прежний снимок сохранён без изменений; "
-                   f"запросов сделано {fetcher.requests_made}.")
+                   f"собранное лежит в чекпоинте (следующий запуск продолжит с места обрыва в течение "
+                   f"{config.ENCAR_SNAPSHOT_RESUME_HOURS:.0f} ч); запросов сделано {fetcher.requests_made}.")
         logger.warning(message)
         save_state(path, last_status=f"blocked: {error}")
         if args.notify:
@@ -419,9 +495,12 @@ def run(args, fetcher: Optional[Fetcher] = None, resolve_fn: Optional[Callable] 
         logger.info(f"encar_snapshot: DRY-RUN — собрано {total} лотов по {len(snapshot['targets'])} моделям, файл не записан")
         return 0
     _write_atomic(path, snapshot)
+    clear_progress(path)
     save_state(path, last_success_at=snapshot["generated_at"], last_status="ok")
+    resumed = (progress or {}).get("targets")
     logger.info(f"encar_snapshot: записан {path} ({sum(len(t['lots']) for t in snapshot['targets'].values())} лотов, "
-                f"запросов {snapshot['request_count']})")
+                f"запросов {snapshot['request_count']}"
+                f"{f', из них возобновлено с чекпоинта: {len(resumed)} целей' if resumed else ''})")
     if args.push and not push_snapshot(path, Path(__file__).resolve().parent, logger):
         # Снимок собран, но не дошёл до репозитория: без него пайплайн через
         # 36 ч замолкает, а задача при этом «успешна» снаружи — тревога обязана
@@ -436,7 +515,7 @@ def run(args, fetcher: Optional[Fetcher] = None, resolve_fn: Optional[Callable] 
 
 def main(argv: Optional[list] = None) -> int:
     parser = argparse.ArgumentParser(description="Локальный сборщик снимка Encar (car.encar.com, только чтение)")
-    parser.add_argument("--force", action="store_true", help="игнорировать интервал между запусками")
+    parser.add_argument("--force", action="store_true", help="игнорировать интервал между запусками и сбросить чекпоинт прерванного сбора")
     parser.add_argument("--push", action="store_true", help="после записи закоммитить и отправить ТОЛЬКО файл снимка (ветка main)")
     parser.add_argument("--notify", action="store_true", help="при остановке отправить предупреждение админу")
     parser.add_argument("--dry-run", dest="dry_run", action="store_true", help="собрать, но файл не писать")

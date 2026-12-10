@@ -401696,3 +401696,390 @@ Call log:
 2026-12-10 02:06:02,622 [INFO] Уведомление об ошибке отправлено администратору
 2026-12-10 02:06:02,623 [INFO] yandex_queue: рано — интервал ещё не прошёл
 2026-12-10 02:06:02,623 [INFO] === Готово: опубликовано 0 постов ===
+2026-12-10 18:43:12,382 [INFO] === Запуск main_pipeline ===
+2026-12-10 18:43:12,953 [INFO] VK_TOKEN проверен — рабочий
+2026-12-10 18:43:13,391 [INFO] registry: сверка с каналом за 7 сут.: постов 6, записано 0
+2026-12-10 18:43:13,919 [INFO] Получены свежие курсы ЦБ: EUR=90.06 USD=82.77 KRW(за 1000)=62.71
+2026-12-10 18:43:13,920 [INFO] Режим поиска: both
+2026-12-10 18:43:13,920 [INFO] ── Целевая модель: Audi Q3 (kbchachacha) ──
+2026-12-10 18:43:13,920 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:15,183 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:15,183 [INFO] kbchachacha: Audi Q3 -> найдено 0 (после фильтров)
+2026-12-10 18:43:15,183 [INFO] ── Целевая модель: Audi Q3 (encar) ──
+2026-12-10 18:43:15,193 [INFO] encar: Audi Q3 -> 20 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:43:15,193 [INFO] ── Целевая модель: Audi Q3 (charancha) ──
+2026-12-10 18:43:15,854 [INFO] charancha: Audi Q3 -> найдено 2 (после фильтров)
+2026-12-10 18:43:15,855 [INFO] ── Целевая модель: Audi Q3 (onbid) ──
+2026-12-10 18:43:17,901 [INFO] onbid: Audi Q3 -> найдено 0 (после фильтров)
+2026-12-10 18:43:17,902 [INFO] ── Целевая модель: Volkswagen Tiguan (kbchachacha) ──
+2026-12-10 18:43:17,903 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:19,027 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:19,027 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:20,143 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:20,143 [INFO] kbchachacha: Volkswagen Tiguan -> найдено 0 (после фильтров)
+2026-12-10 18:43:20,143 [INFO] ── Целевая модель: Volkswagen Tiguan (encar) ──
+2026-12-10 18:43:20,148 [INFO] encar: Volkswagen Tiguan -> 36 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:43:20,148 [INFO] ── Целевая модель: Volkswagen Tiguan (charancha) ──
+2026-12-10 18:43:21,852 [INFO] charancha: Volkswagen Tiguan -> найдено 1 (после фильтров)
+2026-12-10 18:43:21,853 [INFO] ── Целевая модель: Volkswagen Tiguan (onbid) ──
+2026-12-10 18:43:23,974 [INFO] onbid: Volkswagen Tiguan -> найдено 0 (после фильтров)
+2026-12-10 18:43:23,975 [INFO] ── Целевая модель: Kia K3 (kbchachacha) ──
+2026-12-10 18:43:23,975 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:25,094 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:25,094 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:26,228 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:26,228 [INFO] kbchachacha: Kia K3 -> найдено 0 (после фильтров)
+2026-12-10 18:43:26,228 [INFO] ── Целевая модель: Kia K3 (encar) ──
+2026-12-10 18:43:26,234 [INFO] encar: Kia K3 -> 210 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:43:26,234 [INFO] ── Целевая модель: Kia K3 (charancha) ──
+2026-12-10 18:43:29,430 [INFO] charancha: Kia K3 -> найдено 6 (после фильтров)
+2026-12-10 18:43:29,431 [INFO] ── Целевая модель: Kia K3 (onbid) ──
+2026-12-10 18:43:31,573 [INFO] onbid: Kia K3 -> найдено 0 (после фильтров)
+2026-12-10 18:43:31,574 [INFO] ── Целевая модель: Kia K5 (kbchachacha) ──
+2026-12-10 18:43:31,574 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:32,721 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:32,721 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:34,051 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:34,051 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:35,073 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:35,073 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:35,627 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:35,627 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:36,773 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:36,773 [INFO] kbchachacha: Kia K5 -> найдено 0 (после фильтров)
+2026-12-10 18:43:36,773 [INFO] ── Целевая модель: Kia K5 (encar) ──
+2026-12-10 18:43:36,778 [INFO] encar: Kia K5 -> 201 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:43:36,779 [INFO] ── Целевая модель: Kia K5 (charancha) ──
+2026-12-10 18:43:43,174 [INFO] charancha: Kia K5 -> найдено 8 (после фильтров)
+2026-12-10 18:43:43,175 [INFO] ── Целевая модель: Kia K5 (onbid) ──
+2026-12-10 18:43:46,219 [INFO] onbid: Kia K5 -> найдено 0 (после фильтров)
+2026-12-10 18:43:46,220 [INFO] ── Целевая модель: Hyundai Sonata (kbchachacha) ──
+2026-12-10 18:43:46,220 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:47,247 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:47,247 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:48,296 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:48,296 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:49,348 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:49,348 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:49,923 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:49,923 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:51,053 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:51,053 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:43:52,179 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:43:52,179 [INFO] kbchachacha: Hyundai Sonata -> найдено 0 (после фильтров)
+2026-12-10 18:43:52,179 [INFO] ── Целевая модель: Hyundai Sonata (encar) ──
+2026-12-10 18:43:52,185 [INFO] encar: Hyundai Sonata -> 249 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:43:52,186 [INFO] ── Целевая модель: Hyundai Sonata (charancha) ──
+2026-12-10 18:43:59,345 [INFO] charancha: Hyundai Sonata -> найдено 7 (после фильтров)
+2026-12-10 18:43:59,346 [INFO] ── Целевая модель: Hyundai Sonata (onbid) ──
+2026-12-10 18:44:24,894 [ERROR] onbid: страница 1 для Hyundai Sonata: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da64c530>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:44:24,894 [INFO] onbid: Hyundai Sonata -> найдено 0 (после фильтров)
+2026-12-10 18:44:24,894 [INFO] ── Целевая модель: Kia Tasman (kbchachacha) ──
+2026-12-10 18:44:24,895 [INFO] kbchachacha: Kia Tasman -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:44:24,895 [INFO] ── Целевая модель: Kia Tasman (encar) ──
+2026-12-10 18:44:24,900 [INFO] encar: Kia Tasman в снимке нет — 0 лотов
+2026-12-10 18:44:24,901 [INFO] ── Целевая модель: Kia Tasman (charancha) ──
+2026-12-10 18:44:24,901 [INFO] ── Целевая модель: Kia Tasman (onbid) ──
+2026-12-10 18:44:26,905 [INFO] onbid: Kia Tasman -> найдено 0 (после фильтров)
+2026-12-10 18:44:26,906 [INFO] ── Целевая модель: Hyundai Venue (kbchachacha) ──
+2026-12-10 18:44:26,907 [INFO] kbchachacha: Hyundai Venue -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:44:26,907 [INFO] ── Целевая модель: Hyundai Venue (encar) ──
+2026-12-10 18:44:26,912 [INFO] encar: Hyundai Venue в снимке нет — 0 лотов
+2026-12-10 18:44:26,913 [INFO] ── Целевая модель: Hyundai Venue (charancha) ──
+2026-12-10 18:44:26,913 [INFO] ── Целевая модель: Hyundai Venue (onbid) ──
+2026-12-10 18:44:29,934 [INFO] onbid: Hyundai Venue -> найдено 0 (после фильтров)
+2026-12-10 18:44:29,935 [INFO] ── Целевая модель: Hyundai Casper (kbchachacha) ──
+2026-12-10 18:44:29,935 [INFO] kbchachacha: Hyundai Casper -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:44:29,935 [INFO] ── Целевая модель: Hyundai Casper (encar) ──
+2026-12-10 18:44:29,940 [INFO] encar: Hyundai Casper в снимке нет — 0 лотов
+2026-12-10 18:44:29,941 [INFO] ── Целевая модель: Hyundai Casper (charancha) ──
+2026-12-10 18:44:29,941 [INFO] ── Целевая модель: Hyundai Casper (onbid) ──
+2026-12-10 18:44:31,468 [INFO] onbid: Hyundai Casper -> найдено 0 (после фильтров)
+2026-12-10 18:44:31,469 [INFO] ── Целевая модель: Kia Ray (kbchachacha) ──
+2026-12-10 18:44:31,469 [INFO] kbchachacha: Kia Ray -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:44:31,469 [INFO] ── Целевая модель: Kia Ray (encar) ──
+2026-12-10 18:44:31,474 [INFO] encar: Kia Ray в снимке нет — 0 лотов
+2026-12-10 18:44:31,475 [INFO] ── Целевая модель: Kia Ray (charancha) ──
+2026-12-10 18:44:31,475 [INFO] ── Целевая модель: Kia Ray (onbid) ──
+2026-12-10 18:44:57,094 [ERROR] onbid: страница 1 для Kia Ray: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da64f410>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:44:57,094 [INFO] onbid: Kia Ray -> найдено 0 (после фильтров)
+2026-12-10 18:44:57,094 [INFO] ── Целевая модель: Hyundai IONIQ 5 (kbchachacha) ──
+2026-12-10 18:44:57,095 [INFO] kbchachacha: Hyundai IONIQ 5 -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:44:57,095 [INFO] ── Целевая модель: Hyundai IONIQ 5 (encar) ──
+2026-12-10 18:44:57,100 [INFO] encar: Hyundai IONIQ 5 в снимке нет — 0 лотов
+2026-12-10 18:44:57,100 [INFO] ── Целевая модель: Hyundai IONIQ 5 (charancha) ──
+2026-12-10 18:44:57,101 [INFO] ── Целевая модель: Hyundai IONIQ 5 (onbid) ──
+2026-12-10 18:44:59,595 [INFO] onbid: Hyundai IONIQ 5 -> найдено 0 (после фильтров)
+2026-12-10 18:44:59,596 [INFO] ── Целевая модель: Kia EV9 (kbchachacha) ──
+2026-12-10 18:44:59,597 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:45:00,145 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:45:00,145 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:45:01,200 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:45:01,200 [INFO] kbchachacha: Kia EV9 -> найдено 0 (после фильтров)
+2026-12-10 18:45:01,200 [INFO] ── Целевая модель: Kia EV9 (encar) ──
+2026-12-10 18:45:01,206 [INFO] encar: Kia EV9 -> 39 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:45:01,206 [INFO] ── Целевая модель: Kia EV9 (charancha) ──
+2026-12-10 18:45:01,797 [INFO] charancha: Kia EV9 -> найдено 1 (после фильтров)
+2026-12-10 18:45:01,798 [INFO] ── Целевая модель: Kia EV9 (onbid) ──
+2026-12-10 18:45:03,660 [INFO] onbid: Kia EV9 -> найдено 0 (после фильтров)
+2026-12-10 18:45:03,661 [INFO] ── Целевая модель: Genesis GV60 (kbchachacha) ──
+2026-12-10 18:45:03,661 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:45:04,717 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:45:04,717 [INFO] kbchachacha: Genesis GV60 -> найдено 0 (после фильтров)
+2026-12-10 18:45:04,718 [INFO] ── Целевая модель: Genesis GV60 (encar) ──
+2026-12-10 18:45:04,723 [INFO] encar: Genesis GV60 -> 16 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:45:04,723 [INFO] ── Целевая модель: Genesis GV60 (charancha) ──
+2026-12-10 18:45:05,323 [INFO] charancha: Genesis GV60 -> найдено 1 (после фильтров)
+2026-12-10 18:45:05,324 [INFO] ── Целевая модель: Genesis GV60 (onbid) ──
+2026-12-10 18:45:30,896 [ERROR] onbid: страница 1 для Genesis GV60: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da8c8290>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:45:30,896 [INFO] onbid: Genesis GV60 -> найдено 0 (после фильтров)
+2026-12-10 18:45:30,896 [INFO] ── Целевая модель: BYD SEALION 7 (kbchachacha) ──
+2026-12-10 18:45:30,896 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:45:31,445 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:45:31,445 [INFO] kbchachacha: BYD SEALION 7 -> найдено 0 (после фильтров)
+2026-12-10 18:45:31,445 [INFO] ── Целевая модель: BYD SEALION 7 (encar) ──
+2026-12-10 18:45:31,450 [INFO] encar: BYD SEALION 7 в снимке нет — 0 лотов
+2026-12-10 18:45:31,451 [INFO] ── Целевая модель: BYD SEALION 7 (charancha) ──
+2026-12-10 18:45:31,451 [INFO] ── Целевая модель: BYD SEALION 7 (onbid) ──
+2026-12-10 18:45:32,982 [INFO] onbid: BYD SEALION 7 -> найдено 0 (после фильтров)
+2026-12-10 18:45:32,983 [INFO] ── Целевая модель: Kia Sportage (kbchachacha) ──
+2026-12-10 18:45:32,983 [INFO] kbchachacha: Kia Sportage -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:45:32,984 [INFO] ── Целевая модель: Kia Sportage (encar) ──
+2026-12-10 18:45:32,989 [INFO] encar: Kia Sportage в снимке нет — 0 лотов
+2026-12-10 18:45:32,989 [INFO] ── Целевая модель: Kia Sportage (charancha) ──
+2026-12-10 18:45:32,989 [INFO] ── Целевая модель: Kia Sportage (onbid) ──
+2026-12-10 18:45:35,150 [INFO] onbid: Kia Sportage -> найдено 0 (после фильтров)
+2026-12-10 18:45:35,151 [INFO] ── Целевая модель: Renault QM6 (kbchachacha) ──
+2026-12-10 18:45:35,151 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:45:36,165 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:45:36,165 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:45:37,280 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:45:37,280 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:45:37,839 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:45:37,839 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:45:38,838 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:45:38,838 [INFO] kbchachacha: Renault QM6 -> найдено 0 (после фильтров)
+2026-12-10 18:45:38,839 [INFO] ── Целевая модель: Renault QM6 (encar) ──
+2026-12-10 18:45:38,844 [INFO] encar: Renault QM6 -> 91 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:45:38,844 [INFO] ── Целевая модель: Renault QM6 (charancha) ──
+2026-12-10 18:45:41,822 [INFO] charancha: Renault QM6 -> найдено 1 (после фильтров)
+2026-12-10 18:45:41,822 [INFO] ── Целевая модель: Renault QM6 (onbid) ──
+2026-12-10 18:46:07,357 [ERROR] onbid: страница 1 для Renault QM6: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da60ecc0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:46:07,357 [INFO] onbid: Renault QM6 -> найдено 0 (после фильтров)
+2026-12-10 18:46:07,357 [INFO] ── Целевая модель: Renault SM6 (kbchachacha) ──
+2026-12-10 18:46:07,358 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:46:07,911 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:46:07,911 [INFO] kbchachacha: Renault SM6 -> найдено 0 (после фильтров)
+2026-12-10 18:46:07,911 [INFO] ── Целевая модель: Renault SM6 (encar) ──
+2026-12-10 18:46:07,917 [INFO] encar: Renault SM6 -> 8 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:46:07,917 [INFO] ── Целевая модель: Renault SM6 (charancha) ──
+2026-12-10 18:46:09,584 [INFO] charancha: Renault SM6 -> найдено 3 (после фильтров)
+2026-12-10 18:46:09,585 [INFO] ── Целевая модель: Renault SM6 (onbid) ──
+2026-12-10 18:46:11,678 [INFO] onbid: Renault SM6 -> найдено 0 (после фильтров)
+2026-12-10 18:46:11,679 [INFO] ── Целевая модель: Chevrolet Malibu (kbchachacha) ──
+2026-12-10 18:46:11,680 [INFO] kbchachacha: Chevrolet Malibu -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:46:11,680 [INFO] ── Целевая модель: Chevrolet Malibu (encar) ──
+2026-12-10 18:46:11,685 [INFO] encar: Chevrolet Malibu в снимке нет — 0 лотов
+2026-12-10 18:46:11,686 [INFO] ── Целевая модель: Chevrolet Malibu (charancha) ──
+2026-12-10 18:46:11,686 [INFO] ── Целевая модель: Chevrolet Malibu (onbid) ──
+2026-12-10 18:46:13,742 [INFO] onbid: Chevrolet Malibu -> найдено 0 (после фильтров)
+2026-12-10 18:46:13,743 [INFO] ── Целевая модель: Chevrolet Spark (kbchachacha) ──
+2026-12-10 18:46:13,744 [INFO] kbchachacha: Chevrolet Spark -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:46:13,744 [INFO] ── Целевая модель: Chevrolet Spark (encar) ──
+2026-12-10 18:46:13,760 [INFO] encar: Chevrolet Spark в снимке нет — 0 лотов
+2026-12-10 18:46:13,760 [INFO] ── Целевая модель: Chevrolet Spark (charancha) ──
+2026-12-10 18:46:13,761 [INFO] ── Целевая модель: Chevrolet Spark (onbid) ──
+2026-12-10 18:46:38,790 [ERROR] onbid: страница 1 для Chevrolet Spark: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da778620>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:46:38,790 [INFO] onbid: Chevrolet Spark -> найдено 0 (после фильтров)
+2026-12-10 18:46:38,790 [INFO] ── Целевая модель: Chevrolet Trax (kbchachacha) ──
+2026-12-10 18:46:38,791 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:46:39,541 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:46:39,541 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:46:40,665 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:46:40,665 [INFO] kbchachacha: Chevrolet Trax -> найдено 0 (после фильтров)
+2026-12-10 18:46:40,665 [INFO] ── Целевая модель: Chevrolet Trax (encar) ──
+2026-12-10 18:46:40,671 [INFO] encar: Chevrolet Trax -> 75 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:46:40,671 [INFO] ── Целевая модель: Chevrolet Trax (charancha) ──
+2026-12-10 18:46:42,507 [INFO] charancha: Chevrolet Trax -> найдено 1 (после фильтров)
+2026-12-10 18:46:42,508 [INFO] ── Целевая модель: Chevrolet Trax (onbid) ──
+2026-12-10 18:46:44,573 [INFO] onbid: Chevrolet Trax -> найдено 0 (после фильтров)
+2026-12-10 18:46:44,574 [INFO] ── Целевая модель: Chevrolet Trailblazer (kbchachacha) ──
+2026-12-10 18:46:44,574 [INFO] kbchachacha: Chevrolet Trailblazer -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:46:44,574 [INFO] ── Целевая модель: Chevrolet Trailblazer (encar) ──
+2026-12-10 18:46:44,580 [INFO] encar: Chevrolet Trailblazer в снимке нет — 0 лотов
+2026-12-10 18:46:44,580 [INFO] ── Целевая модель: Chevrolet Trailblazer (charancha) ──
+2026-12-10 18:46:44,580 [INFO] ── Целевая модель: Chevrolet Trailblazer (onbid) ──
+2026-12-10 18:47:10,084 [ERROR] onbid: страница 1 для Chevrolet Trailblazer: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da53fe00>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:47:10,084 [INFO] onbid: Chevrolet Trailblazer -> найдено 0 (после фильтров)
+2026-12-10 18:47:10,084 [INFO] ── Целевая модель: Mini Countryman (kbchachacha) ──
+2026-12-10 18:47:10,085 [INFO] kbchachacha: Mini Countryman -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:47:10,085 [INFO] ── Целевая модель: Mini Countryman (encar) ──
+2026-12-10 18:47:10,090 [INFO] encar: Mini Countryman в снимке нет — 0 лотов
+2026-12-10 18:47:10,090 [INFO] ── Целевая модель: Mini Countryman (charancha) ──
+2026-12-10 18:47:10,091 [INFO] ── Целевая модель: Mini Countryman (onbid) ──
+2026-12-10 18:47:35,608 [ERROR] onbid: страница 1 для Mini Countryman: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da8ca7e0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:47:35,608 [INFO] onbid: Mini Countryman -> найдено 0 (после фильтров)
+2026-12-10 18:47:35,608 [INFO] ── Целевая модель: Mini Clubman (kbchachacha) ──
+2026-12-10 18:47:35,609 [INFO] kbchachacha: Mini Clubman -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:47:35,609 [INFO] ── Целевая модель: Mini Clubman (encar) ──
+2026-12-10 18:47:35,614 [INFO] encar: Mini Clubman в снимке нет — 0 лотов
+2026-12-10 18:47:35,614 [INFO] ── Целевая модель: Mini Clubman (charancha) ──
+2026-12-10 18:47:35,615 [INFO] ── Целевая модель: Mini Clubman (onbid) ──
+2026-12-10 18:48:01,001 [ERROR] onbid: страница 1 для Mini Clubman: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da53d400>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:48:01,001 [INFO] onbid: Mini Clubman -> найдено 0 (после фильтров)
+2026-12-10 18:48:01,001 [INFO] ── Целевая модель: Mini Convertible (kbchachacha) ──
+2026-12-10 18:48:01,002 [INFO] kbchachacha: Mini Convertible -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-10 18:48:01,002 [INFO] ── Целевая модель: Mini Convertible (encar) ──
+2026-12-10 18:48:01,008 [INFO] encar: Mini Convertible в снимке нет — 0 лотов
+2026-12-10 18:48:01,008 [INFO] ── Целевая модель: Mini Convertible (charancha) ──
+2026-12-10 18:48:01,008 [INFO] ── Целевая модель: Mini Convertible (onbid) ──
+2026-12-10 18:48:26,600 [ERROR] onbid: страница 1 для Mini Convertible: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da8ca570>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:48:26,600 [INFO] onbid: Mini Convertible -> найдено 0 (после фильтров)
+2026-12-10 18:48:26,600 [INFO] ── Целевая модель: Peugeot 3008 (kbchachacha) ──
+2026-12-10 18:48:26,600 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:48:27,649 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:48:27,649 [INFO] kbchachacha: Peugeot 3008 -> найдено 0 (после фильтров)
+2026-12-10 18:48:27,649 [INFO] ── Целевая модель: Peugeot 3008 (encar) ──
+2026-12-10 18:48:27,655 [INFO] encar: Peugeot 3008 -> 8 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:48:27,656 [INFO] ── Целевая модель: Peugeot 3008 (charancha) ──
+2026-12-10 18:48:28,304 [INFO] charancha: Peugeot 3008 -> найдено 0 (после фильтров)
+2026-12-10 18:48:28,305 [INFO] ── Целевая модель: Peugeot 3008 (onbid) ──
+2026-12-10 18:48:30,191 [INFO] onbid: Peugeot 3008 -> найдено 0 (после фильтров)
+2026-12-10 18:48:30,192 [INFO] ── Целевая модель: Peugeot 5008 (kbchachacha) ──
+2026-12-10 18:48:30,193 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:48:31,222 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:48:31,222 [INFO] kbchachacha: Peugeot 5008 -> найдено 0 (после фильтров)
+2026-12-10 18:48:31,222 [INFO] ── Целевая модель: Peugeot 5008 (encar) ──
+2026-12-10 18:48:31,227 [INFO] encar: Peugeot 5008 -> 4 лотов из снимка (возраст 0.2 ч)
+2026-12-10 18:48:31,228 [INFO] ── Целевая модель: Peugeot 5008 (charancha) ──
+2026-12-10 18:48:31,855 [INFO] charancha: Peugeot 5008 -> найдено 0 (после фильтров)
+2026-12-10 18:48:31,856 [INFO] ── Целевая модель: Peugeot 5008 (onbid) ──
+2026-12-10 18:48:57,248 [ERROR] onbid: страница 1 для Peugeot 5008: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da8ca9f0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:48:57,248 [INFO] onbid: Peugeot 5008 -> найдено 0 (после фильтров)
+2026-12-10 18:48:57,248 [INFO] filter_year_range (target_collector): отброшено 152 объявлений вне диапазона года 2022-2023 (или без года)
+2026-12-10 18:48:57,249 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42550702): цена 68,000,000 ₩ выше 1.3x медианы партии по модели (42,150,000 ₩, 22 лотов) на 61%
+2026-12-10 18:48:57,249 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43264837): цена 77,770,000 ₩ выше 1.3x медианы партии по модели (44,220,000 ₩, 30 лотов) на 75%
+2026-12-10 18:48:57,250 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43218108): цена 24,500,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 47%
+2026-12-10 18:48:57,250 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43216651): цена 24,500,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 47%
+2026-12-10 18:48:57,250 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43237094): цена 25,900,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 55%
+2026-12-10 18:48:57,250 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43221318): цена 25,900,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 55%
+2026-12-10 18:48:57,250 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/41262808): цена 21,700,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 30%
+2026-12-10 18:48:57,250 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/41253667): цена 21,700,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 30%
+2026-12-10 18:48:57,250 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43291738): цена 22,000,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 32%
+2026-12-10 18:48:57,250 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43190980): цена 25,090,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 50%
+2026-12-10 18:48:57,251 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43181866): цена 25,090,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 50%
+2026-12-10 18:48:57,251 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/41726588): цена 21,900,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 31%
+2026-12-10 18:48:57,251 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43218054): цена 23,600,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 41%
+2026-12-10 18:48:57,251 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43200858): цена 23,600,000 ₩ выше 1.3x медианы партии по модели (16,645,000 ₩, 216 лотов) на 41%
+2026-12-10 18:48:57,251 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/41149644): цена 31,500,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 34%
+2026-12-10 18:48:57,251 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/41148338): цена 31,500,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 34%
+2026-12-10 18:48:57,251 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42331070): цена 35,500,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 51%
+2026-12-10 18:48:57,251 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/41442002): цена 30,700,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 31%
+2026-12-10 18:48:57,252 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42756042): цена 31,490,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 34%
+2026-12-10 18:48:57,252 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42747637): цена 31,490,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 34%
+2026-12-10 18:48:57,252 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42268242): цена 34,800,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 48%
+2026-12-10 18:48:57,252 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43173480): цена 36,000,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 53%
+2026-12-10 18:48:57,252 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43172804): цена 36,000,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 53%
+2026-12-10 18:48:57,252 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42375842): цена 30,900,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 32%
+2026-12-10 18:48:57,252 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43253160): цена 31,900,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 36%
+2026-12-10 18:48:57,252 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43246991): цена 31,900,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 36%
+2026-12-10 18:48:57,253 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43245797): цена 32,000,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 36%
+2026-12-10 18:48:57,253 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43243476): цена 32,000,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 36%
+2026-12-10 18:48:57,253 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42843486): цена 32,000,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 36%
+2026-12-10 18:48:57,253 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43268794): цена 32,000,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 36%
+2026-12-10 18:48:57,253 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42767478): цена 31,000,000 ₩ выше 1.3x медианы партии по модели (23,400,000 ₩, 209 лотов) на 32%
+2026-12-10 18:48:57,253 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43270739): цена 31,800,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 36%
+2026-12-10 18:48:57,253 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43280323): цена 31,100,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 33%
+2026-12-10 18:48:57,253 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43276884): цена 31,100,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 33%
+2026-12-10 18:48:57,254 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42348417): цена 38,800,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 66%
+2026-12-10 18:48:57,254 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42345805): цена 38,800,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 66%
+2026-12-10 18:48:57,254 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43242612): цена 31,500,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 34%
+2026-12-10 18:48:57,254 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43240780): цена 31,500,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 34%
+2026-12-10 18:48:57,254 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43293894): цена 33,900,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 45%
+2026-12-10 18:48:57,254 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42460109): цена 36,990,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 58%
+2026-12-10 18:48:57,254 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/42449053): цена 36,990,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 58%
+2026-12-10 18:48:57,254 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43332468): цена 50,000,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 114%
+2026-12-10 18:48:57,255 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43330349): цена 50,000,000 ₩ выше 1.3x медианы партии по модели (23,345,000 ₩, 190 лотов) на 114%
+2026-12-10 18:48:57,255 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43325582): цена 25,500,000 ₩ выше 1.3x медианы партии по модели (18,850,000 ₩, 50 лотов) на 35%
+2026-12-10 18:48:57,255 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43202266): цена 29,000,000 ₩ выше 1.3x медианы партии по модели (18,850,000 ₩, 50 лотов) на 53%
+2026-12-10 18:48:57,255 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43299371): цена 26,900,000 ₩ выше 1.3x медианы партии по модели (18,850,000 ₩, 50 лотов) на 42%
+2026-12-10 18:48:57,255 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43278595): цена 26,500,000 ₩ выше 1.3x медианы партии по модели (18,850,000 ₩, 50 лотов) на 40%
+2026-12-10 18:48:57,255 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43122180): цена 22,990,000 ₩ выше 1.3x медианы партии по модели (16,900,000 ₩, 5 лотов) на 36%
+2026-12-10 18:48:57,255 [ERROR] Пост отклонён (https://www.charancha.com/cars/01a19fc7-b116-7885-9f44-30d3bf608a39): цена 23,700,000 ₩ выше 1.3x медианы партии по модели (16,900,000 ₩, 5 лотов) на 40%
+2026-12-10 18:48:57,255 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43156739): цена 33,900,000 ₩ выше 1.3x медианы партии по модели (23,900,000 ₩, 6 лотов) на 41%
+2026-12-10 18:48:57,256 [ERROR] Пост отклонён (https://fem.encar.com/cars/detail/43156735): цена 33,900,000 ₩ выше 1.3x медианы партии по модели (23,900,000 ₩, 6 лотов) на 41%
+2026-12-10 18:48:57,256 [INFO] check_price_vs_batch_median (target_collector): отброшено 51 лотов дороже 1.3x медианы своей модели в партии
+2026-12-10 18:48:57,256 [INFO] broad_search: сегмент этого прогона — мощнее / бизнес-класс (140-160 л.с.) (3/4)
+2026-12-10 18:48:57,256 [INFO] ── Широкий поиск: kbchachacha (hp в [140, 160]) ──
+2026-12-10 18:48:57,256 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-10 18:48:58,266 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-10 18:48:58,266 [INFO] kbchachacha (broad): найдено 0 машин с hp в [140, 160]
+2026-12-10 18:48:58,266 [INFO] ── Широкий поиск: encar (hp в [140, 160]) ──
+2026-12-10 18:48:58,266 [INFO] encar: широкий поиск в режиме снимка не поддерживается (снимок собирается по target_models.json) — пропуск
+2026-12-10 18:48:58,266 [INFO] ── Широкий поиск: charancha (hp в [140, 160]) ──
+2026-12-10 18:49:03,921 [INFO] charancha (broad): найдено 1 машин с hp в [140, 160]
+2026-12-10 18:49:03,922 [INFO] ── Широкий поиск: onbid (hp в [140, 160]) ──
+2026-12-10 18:49:30,096 [ERROR] onbid (broad): страница 1: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x79a0da8ca4e0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-10 18:49:30,096 [INFO] onbid (broad): найдено 0 машин с hp в [140, 160]
+2026-12-10 18:49:30,096 [INFO] filter_year_range (broad_collector): отброшено 1 объявлений вне диапазона года 2022-2023 (или без года)
+2026-12-10 18:49:30,097 [WARNING] check_source_health: Источник(и) не дали НИ ОДНОГО объявления за этот прогон main_pipeline.py (targeted+broad суммарно): kbchachacha, onbid. Похоже на 'тихую смерть' резолвера/поиска — см. FINAL_STATE.md про инцидент 2026-07-20 (kbchachacha/charancha молчали неделями незамеченными).
+2026-12-10 18:49:30,469 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-10 18:49:30,492 [INFO] Найдено 785 объявлений, кандидатов на публикацию (новые, не старше 14 дн., пробег до 40000 км, ещё не опубликованные): 217
+2026-12-10 18:49:30,493 [INFO] Пре-фильтр причины отсева: {'bad_title': 73, 'missing:cc+hp+fuel_code': 35, 'missing:cc': 9, 'missing:hp+fuel_code': 2, 'photos<min': 1}
+2026-12-10 18:49:30,493 [INFO] Пре-фильтр: убрано 120 из 217 кандидатов (нет данных для цены / < 3 фото / нечитаемый заголовок)
+2026-12-10 18:49:30,813 [WARNING] encar: не удалось получить заводскую цену для 43186624: 404 Client Error: Not Found for url: https://api.encar.com/v1/readside/vehicle/43186624
+2026-12-10 18:49:30,814 [WARNING] check_price_vs_new_krw: нет эталонной цены нового (new_price_max_krw не заполнен) для 'Kia K3 1.6 (база, Смартстрим Гамма-II MPI)' — не могу проверить цену 18,500,000 ₩
+2026-12-10 18:49:30,817 [WARNING] Публикация пропущена: дубль https://fem.encar.com/cars/detail/43186624 — уже опубликован: https://t.me/auto_generals/6171 (2026-12-02T09:56 UTC, lead, способ auto); совпадение: модель+год+пробег — Kia K3 1.6 2023 / 19783 км
+2026-12-10 18:49:30,817 [INFO] Пропущено как дубль Kia K3: Пост https://fem.encar.com/cars/detail/43186624 пропущен как дубль: уже опубликован: https://t.me/auto_generals/6171 (2026-12-02T09:56 UTC, lead, способ auto); совпадение: модель+год+пробег — Kia K3 1.6 2023 / 19783 км
+2026-12-10 18:49:30,972 [WARNING] encar: не удалось получить заводскую цену для 43216292: 404 Client Error: Not Found for url: https://api.encar.com/v1/readside/vehicle/43216292
+2026-12-10 18:49:30,975 [WARNING] Публикация пропущена: дубль https://fem.encar.com/cars/detail/43216292 — уже опубликован: https://t.me/auto_generals/6194 (2026-12-05T15:03 UTC, lead, способ auto); совпадение: модель+год+пробег — Kia K5 2.0 2023 / 17588 км
+2026-12-10 18:49:30,975 [INFO] Пропущено как дубль Kia K5: Пост https://fem.encar.com/cars/detail/43216292 пропущен как дубль: уже опубликован: https://t.me/auto_generals/6194 (2026-12-05T15:03 UTC, lead, способ auto); совпадение: модель+год+пробег — Kia K5 2.0 2023 / 17588 км
+2026-12-10 18:49:31,000 [WARNING] encar: не удалось получить заводскую цену для 43246272: 404 Client Error: Not Found for url: https://api.encar.com/v1/readside/vehicle/43246272
+2026-12-10 18:49:31,001 [WARNING] check_price_vs_new_krw: нет эталонной цены нового (new_price_max_krw не заполнен) для 'Hyundai Sonata The Edge (DN8) 2.0 Gasoline (Smartstream G2.0 MPi)' — не могу проверить цену 25,500,000 ₩
+2026-12-10 18:49:31,003 [WARNING] Публикация пропущена: дубль https://fem.encar.com/cars/detail/43246272 — уже опубликован: https://t.me/auto_generals/4615 (2026-09-22T04:29 UTC, lead, способ auto); совпадение: модель+год+пробег — Hyundai Sonata 2023 / 33843 км
+2026-12-10 18:49:31,003 [INFO] Пропущено как дубль Hyundai Sonata: Пост https://fem.encar.com/cars/detail/43246272 пропущен как дубль: уже опубликован: https://t.me/auto_generals/4615 (2026-09-22T04:29 UTC, lead, способ auto); совпадение: модель+год+пробег — Hyundai Sonata 2023 / 33843 км
+2026-12-10 18:49:31,047 [WARNING] encar: не удалось получить заводскую цену для 43182744: 404 Client Error: Not Found for url: https://api.encar.com/v1/readside/vehicle/43182744
+2026-12-10 18:49:31,048 [WARNING] check_price_vs_new_krw: нет эталонной цены нового (new_price_max_krw не заполнен) для 'Chevrolet Trax Crossover 1.2 Turbo' — не могу проверить цену 21,400,000 ₩
+2026-12-10 18:49:31,050 [WARNING] Публикация пропущена: дубль https://fem.encar.com/cars/detail/43182744 — уже опубликован: https://t.me/auto_generals/6198 (2026-12-05T23:44 UTC, lead, способ auto); совпадение: модель+год+пробег — Chevrolet Trax 1.2 RS 2023 / 11236 км
+2026-12-10 18:49:31,050 [INFO] Пропущено как дубль Chevrolet Trax: Пост https://fem.encar.com/cars/detail/43182744 пропущен как дубль: уже опубликован: https://t.me/auto_generals/6198 (2026-12-05T23:44 UTC, lead, способ auto); совпадение: модель+год+пробег — Chevrolet Trax 1.2 RS 2023 / 11236 км
+2026-12-10 18:49:31,094 [WARNING] encar: не удалось получить заводскую цену для 43254767: 404 Client Error: Not Found for url: https://api.encar.com/v1/readside/vehicle/43254767
+2026-12-10 18:49:31,095 [WARNING] check_price_vs_new_krw: модель 'Peugeot 3008 1.2 Pure Tech GT' не распознана в model_specs.py — не могу проверить цену 23,900,000 ₩ относительно цены нового
+2026-12-10 18:49:31,097 [WARNING] Публикация пропущена: дубль https://fem.encar.com/cars/detail/43254767 — уже опубликован: https://t.me/auto_generals/6203 (2026-12-05T23:45 UTC, lead, способ auto); совпадение: модель+год+пробег — Peugeot 3008 1.2 Pure Tech GT 2022 / 37597 км
+2026-12-10 18:49:31,097 [INFO] Пропущено как дубль Peugeot 3008: Пост https://fem.encar.com/cars/detail/43254767 пропущен как дубль: уже опубликован: https://t.me/auto_generals/6203 (2026-12-05T23:45 UTC, lead, способ auto); совпадение: модель+год+пробег — Peugeot 3008 1.2 Pure Tech GT 2022 / 37597 км
+2026-12-10 18:49:31,203 [WARNING] encar: не удалось получить заводскую цену для 43320421: 404 Client Error: Not Found for url: https://api.encar.com/v1/readside/vehicle/43320421
+2026-12-10 18:49:31,204 [WARNING] check_price_vs_new_krw: нет эталонной цены нового (new_price_max_krw не заполнен) для 'Audi Q3 35 TDI' — не могу проверить цену 39,000,000 ₩
+2026-12-10 18:49:32,124 [INFO] ✅ Альбом из 4 фото успешно отправлен в Telegram
+2026-12-10 18:49:35,393 [ERROR] VK API photos.saveWallPhoto: ошибка 100 — One of the parameters specified was missing or invalid: photo is undefined
+2026-12-10 18:49:35,394 [WARNING] VK: попытка 1/3, ответ upload-сервера для https://ci.encar.com/carpicture01/pic4331/43315137_001.jpg: server=909128, photo='', hash='f3e69fae43c45a7dab41ea0aec7dae76'
+2026-12-10 18:49:48,396 [ERROR] VK API photos.saveWallPhoto: ошибка 100 — One of the parameters specified was missing or invalid: photo is undefined
+2026-12-10 18:49:48,397 [WARNING] VK: попытка 1/3, ответ upload-сервера для https://ci.encar.com/carpicture01/pic4331/43315137_004.jpg: server=903720, photo='', hash='05f6b1c1bb0be5b7535da0289e49cc00'
+2026-12-10 18:49:52,012 [ERROR] VK API photos.saveWallPhoto: ошибка 100 — One of the parameters specified was missing or invalid: photo is undefined
+2026-12-10 18:49:52,013 [WARNING] VK: попытка 2/3, ответ upload-сервера для https://ci.encar.com/carpicture01/pic4331/43315137_004.jpg: server=847312, photo='', hash='ab93243de712369d975778712030085b'
+2026-12-10 18:50:03,736 [INFO] VK: пост опубликован (post_id=86)
+2026-12-10 18:50:03,737 [INFO] [1/2] Опубликовано: Audi Q3 35 TDI
+2026-12-10 18:50:05,847 [WARNING] encar: не удалось получить заводскую цену для 43321405: 404 Client Error: Not Found for url: https://api.encar.com/v1/readside/vehicle/43321405
+2026-12-10 18:50:05,848 [WARNING] check_price_vs_new_krw: нет эталонной цены нового (new_price_max_krw не заполнен) для 'Renault QM6 2.0 GDe' — не могу проверить цену 14,990,000 ₩
+2026-12-10 18:50:30,473 [INFO] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-10 18:50:30,490 [INFO] tts_generator: текст подводки сгенерирован (вариант 1, 57 слов, 435 вх. + 174 исх. токенов)
+2026-12-10 18:50:30,490 [INFO] tts_generator: пробую озвучку через edge
+2026-12-10 18:51:02,981 [INFO] tts_generator: озвучка готова (edge)
+2026-12-10 18:51:35,525 [INFO] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-10 18:51:35,526 [INFO] tts_generator: текст подводки сгенерирован (вариант 1, 45 слов, 435 вх. + 140 исх. токенов)
+2026-12-10 18:51:35,526 [INFO] tts_generator: пробую озвучку через edge
+2026-12-10 18:51:45,701 [WARNING] tts_generator: edge-tts не смог синтезировать речь (попытка 1/4, голос ru-RU-DmitryNeural): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+2026-12-10 18:51:57,690 [WARNING] tts_generator: edge-tts не смог синтезировать речь (попытка 2/4, голос ru-RU-DmitryNeural): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+2026-12-10 18:52:12,161 [WARNING] tts_generator: edge-tts не смог синтезировать речь (попытка 3/4, голос ru-RU-SvetlanaNeural): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+2026-12-10 18:52:36,389 [INFO] tts_generator: edge-tts сработал с попытки 4 (голос ru-RU-SvetlanaNeural)
+2026-12-10 18:52:36,389 [INFO] tts_generator: озвучка готова (edge)
+2026-12-10 18:52:46,165 [INFO] ✅ Альбом из 4 фото успешно отправлен в Telegram
+2026-12-10 18:52:48,751 [ERROR] VK API photos.saveWallPhoto: ошибка 100 — One of the parameters specified was missing or invalid: photo is undefined
+2026-12-10 18:52:48,752 [WARNING] VK: попытка 1/3, ответ upload-сервера для https://ci.encar.com/carpicture01/pic4331/43319748_001.jpg: server=856404, photo='', hash='f7d68bca7257762481f41334694d2c39'
+2026-12-10 18:52:55,904 [ERROR] VK API photos.saveWallPhoto: ошибка 100 — One of the parameters specified was missing or invalid: photo is undefined
+2026-12-10 18:52:55,905 [WARNING] VK: попытка 1/3, ответ upload-сервера для https://ci.encar.com/carpicture01/pic4331/43319748_003.jpg: server=855408, photo='', hash='3fd8a56d25654fe7d387e82f6de8a0d8'
+2026-12-10 18:53:08,503 [INFO] VK: видео загружено (video-239942884_456239058)
+2026-12-10 18:53:11,181 [INFO] VK: пост опубликован (post_id=87)
+2026-12-10 18:53:12,655 [INFO] ✅ Видео успешно отправлено в Telegram
+2026-12-10 18:53:12,661 [INFO] [2/2] Опубликовано: Renault QM6 2.0 LPe SE 2WD
+2026-12-10 18:53:14,678 [INFO] Пропущено как дубли (реестр published.jsonl): 5
+2026-12-10 18:53:14,678 [INFO] yandex_queue: рано — интервал ещё не прошёл
+2026-12-10 18:53:14,678 [INFO] === Готово: опубликовано 2 постов ===

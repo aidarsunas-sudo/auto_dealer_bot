@@ -231,15 +231,17 @@ EXCHANGE_SPREAD_PCT: float = KOREA_COSTS_PCT  # устаревшее имя: о�
 
 # Фиксированный курс ПОКУПКИ воны, ₩ за 1 ₽ (например 15.2). Если задан, цена машины считается как
 # цена в ₩ / KRW_PER_RUB (вместо «курс ЦБ × (1 + KOREA_COSTS_PCT)»), KOREA_COSTS_PCT при этом не
-# применяется; таможня по-прежнему по ЦБ. По умолчанию (переменная не задана) — 15,2 ₩/₽ с 2026-10-08.
+# применяется; таможня по-прежнему по ЦБ. По умолчанию (переменная не задана) — 15,2 ₩/₽ с 2026-12-10.
 # Явно пустая переменная KRW_PER_RUB= или 0 = режим «ЦБ + надбавка».
 # Режим нужен, чтобы воспроизводить цены, посчитанные по реальному курсу покупки владельца
 # (контрольный лот Kia Ray Signature: 15,2 ₩/₽ и комиссия 2,5% дают 1 533 901 ₽ при ставке 12 млн ₩).
 _KRW_PER_RUB_RAW = os.getenv("KRW_PER_RUB", "15.2").strip()
 KRW_PER_RUB: float | None = float(_KRW_PER_RUB_RAW) if _KRW_PER_RUB_RAW and float(_KRW_PER_RUB_RAW) > 0 else None
 # Когда курс покупки обновляли в последний раз (YYYY-MM-DD). При смене KRW_PER_RUB обновляйте и дату:
-# старше KRW_RATE_MAX_AGE_DAYS дней -> pricing.calculate_price() добавляет предупреждение в результат.
-KRW_PER_RUB_UPDATED: str = os.getenv("KRW_PER_RUB_UPDATED", "2026-10-08").strip()
+# старше KRW_RATE_MAX_AGE_DAYS дней -> pricing.calculate_price() добавляет предупреждение в результат,
+# а render_post по нему БЛОКИРУЕТ пост — канал молчит, пока дату не обновят (инцидент 2026-12-06…10:
+# посты не выходили 4 дня, пока дата не устарела сверх порога; владелец подтвердил курс 15,2 актуальным).
+KRW_PER_RUB_UPDATED: str = os.getenv("KRW_PER_RUB_UPDATED", "2026-12-10").strip()
 KRW_RATE_MAX_AGE_DAYS: int = int(os.getenv("KRW_RATE_MAX_AGE_DAYS", "7"))
 
 # --- Кто ввозит (влияет на расчёт утильсбора) ---

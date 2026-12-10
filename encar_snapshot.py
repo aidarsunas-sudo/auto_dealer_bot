@@ -480,7 +480,7 @@ def run(args, fetcher: Optional[Fetcher] = None, resolve_fn: Optional[Callable] 
     try:
         snapshot = build_snapshot(targets, fetcher, resolve_fn, logger,
                                   resume_targets=(progress or {}).get("targets"),
-                                  on_progress=_flush)
+                                  on_progress=None if args.dry_run else _flush)
     except SnapshotBlocked as error:
         message = (f"⚠️ Encar снимок: сбор остановлен — {error}. Прежний снимок сохранён без изменений; "
                    f"собранное лежит в чекпоинте (следующий запуск продолжит с места обрыва в течение "

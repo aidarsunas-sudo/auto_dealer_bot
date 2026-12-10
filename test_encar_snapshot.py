@@ -202,6 +202,10 @@ def run_resume_checks(results):
         es.run(args(), fetcher=SeqFetcher(), resolve_fn=resolve, now=NOW)
         code6 = es.run(args(), fetcher=SeqFetcher(), resolve_fn=resolve, now=NOW)
         results.append(_check("гейт 12 ч по-прежнему блокирует повторный запуск без чекпоинта", code6 == 3))
+
+        es._progress_path(out).unlink(missing_ok=True)  # убрать файл от проверки устаревшего чекпоинта
+        es.run(args(force=True, dry_run=True), fetcher=SeqFetcher(), resolve_fn=resolve, now=NOW)
+        results.append(_check("dry-run не создаёт чекпоинт", not es._progress_path(out).exists()))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 

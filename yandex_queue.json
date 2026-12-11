@@ -1,58 +1,6 @@
 [
   {
     "car": {
-      "brand": "Kia",
-      "model": "K3",
-      "trim": "1.6",
-      "external_id": "43188594",
-      "year": 2023,
-      "month": 10,
-      "mileage_km": 19783,
-      "cc": 1598,
-      "hp": 123,
-      "fuel_code": "petrol",
-      "price": 18500000,
-      "specs": "1598 см³, 123 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43188594",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture08/pic4318/43186624_001.jpg",
-        "https://ci.encar.com/carpicture08/pic4318/43186624_003.jpg",
-        "https://ci.encar.com/carpicture08/pic4318/43186624_004.jpg",
-        "https://ci.encar.com/carpicture08/pic4318/43186624_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-02T09:56:59.331726"
-  },
-  {
-    "car": {
-      "brand": "Kia",
-      "model": "K5",
-      "trim": "2.0",
-      "external_id": "43193511",
-      "year": 2023,
-      "month": 10,
-      "mileage_km": 5214,
-      "cc": 1999,
-      "hp": 160,
-      "fuel_code": "petrol",
-      "price": 24400000,
-      "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43193511",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture09/pic4319/43193511_001.jpg",
-        "https://ci.encar.com/carpicture09/pic4319/43193511_003.jpg",
-        "https://ci.encar.com/carpicture09/pic4319/43193511_004.jpg",
-        "https://ci.encar.com/carpicture09/pic4319/43193511_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-02T09:57:16.325851"
-  },
-  {
-    "car": {
       "brand": "Hyundai",
       "model": "Sonata",
       "trim": "2.0",
@@ -102,32 +50,6 @@
       "transmission": "오토"
     },
     "added_at": "2026-12-05T15:04:37.391638"
-  },
-  {
-    "car": {
-      "brand": "Audi",
-      "model": "Q3",
-      "trim": "35 TDI",
-      "external_id": "43320421",
-      "year": 2023,
-      "month": 10,
-      "mileage_km": 36734,
-      "cc": 1968,
-      "hp": 150,
-      "fuel_code": "diesel",
-      "price": 39000000,
-      "specs": "1968 см³, 150 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43320421",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture01/pic4331/43315137_001.jpg",
-        "https://ci.encar.com/carpicture01/pic4331/43315137_003.jpg",
-        "https://ci.encar.com/carpicture01/pic4331/43315137_004.jpg",
-        "https://ci.encar.com/carpicture01/pic4331/43315137_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-10T18:50:03.737018"
   },
   {
     "car": {

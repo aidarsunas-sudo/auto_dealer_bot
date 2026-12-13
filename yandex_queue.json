@@ -1,80 +1,54 @@
 [
   {
     "car": {
-      "brand": "Hyundai",
-      "model": "Sonata",
-      "trim": "2.0",
-      "external_id": "43197394",
-      "year": 2022,
-      "month": 4,
-      "mileage_km": 38803,
-      "cc": 1999,
-      "hp": 160,
+      "brand": "Kia",
+      "model": "K3",
+      "trim": "1.6",
+      "external_id": "43102253",
+      "year": 2023,
+      "month": 7,
+      "mileage_km": 18194,
+      "cc": 1598,
+      "hp": 123,
       "fuel_code": "petrol",
-      "price": 22600000,
-      "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43197394",
+      "price": 21300000,
+      "specs": "1598 см³, 123 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43102253",
       "source": "encar",
       "photos": [
-        "https://ci.encar.com/carpicture09/pic4319/43197394_027.jpg",
-        "https://ci.encar.com/carpicture09/pic4319/43197394_003.jpg",
-        "https://ci.encar.com/carpicture09/pic4319/43197394_004.jpg",
-        "https://ci.encar.com/carpicture09/pic4319/43197394_007.jpg"
+        "https://ci.encar.com/carpicture09/pic4309/43095490_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4309/43095490_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4309/43095490_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4309/43095490_007.jpg"
       ],
       "transmission": "오토"
     },
-    "added_at": "2026-12-05T15:03:51.799225"
+    "added_at": "2026-12-13T20:50:08.443413"
   },
   {
     "car": {
       "brand": "Kia",
       "model": "K5",
       "trim": "2.0",
-      "external_id": "43220558",
-      "year": 2023,
-      "month": 9,
-      "mileage_km": 17588,
+      "external_id": "43255677",
+      "year": 2022,
+      "month": 11,
+      "mileage_km": 32538,
       "cc": 1999,
       "hp": 160,
       "fuel_code": "petrol",
-      "price": 24000000,
+      "price": 24500000,
       "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43220558",
+      "url": "https://fem.encar.com/cars/detail/43255677",
       "source": "encar",
       "photos": [
-        "https://ci.encar.com/carpicture01/pic4321/43216292_001.jpg",
-        "https://ci.encar.com/carpicture01/pic4321/43216292_003.jpg",
-        "https://ci.encar.com/carpicture01/pic4321/43216292_004.jpg",
-        "https://ci.encar.com/carpicture01/pic4321/43216292_007.jpg"
+        "https://ci.encar.com/carpicture05/pic4325/43255677_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43255677_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43255677_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43255677_007.jpg"
       ],
       "transmission": "오토"
     },
-    "added_at": "2026-12-05T15:04:37.391638"
-  },
-  {
-    "car": {
-      "brand": "Renault",
-      "model": "QM6",
-      "trim": "2.0 LPe SE 2WD",
-      "external_id": "43321405",
-      "year": 2022,
-      "month": 1,
-      "mileage_km": 38117,
-      "cc": 1998,
-      "hp": 144,
-      "fuel_code": "petrol",
-      "price": 14990000,
-      "specs": "1998 см³, 144 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43321405",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture01/pic4331/43319748_001.jpg",
-        "https://ci.encar.com/carpicture01/pic4331/43319748_003.jpg",
-        "https://ci.encar.com/carpicture01/pic4331/43319748_004.jpg",
-        "https://ci.encar.com/carpicture01/pic4331/43319748_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-10T18:53:12.660892"
+    "added_at": "2026-12-13T20:51:57.477914"
   }
 ]

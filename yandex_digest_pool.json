@@ -102,5 +102,57 @@
       "transmission": "오토"
     },
     "published_at": "2026-12-15T09:21:38.069363"
+  },
+  {
+    "car": {
+      "brand": "Kia",
+      "model": "K3",
+      "trim": "1.6",
+      "external_id": "43251436",
+      "year": 2022,
+      "month": 11,
+      "mileage_km": 30405,
+      "cc": 1598,
+      "hp": 123,
+      "fuel_code": "petrol",
+      "price": 16700000,
+      "specs": "1598 см³, 123 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43251436",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4325/43251436_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43251436_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43251436_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43251436_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "published_at": "2026-12-16T05:32:24.794725"
+  },
+  {
+    "car": {
+      "brand": "Kia",
+      "model": "K5",
+      "trim": "2.0",
+      "external_id": "43252928",
+      "year": 2023,
+      "month": 10,
+      "mileage_km": 20000,
+      "cc": 1999,
+      "hp": 160,
+      "fuel_code": "petrol",
+      "price": 28500000,
+      "specs": "1999 см³, 160 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43252928",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4325/43252928_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43252928_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43252928_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43252928_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "published_at": "2026-12-16T05:32:42.809041"
   }
 ]

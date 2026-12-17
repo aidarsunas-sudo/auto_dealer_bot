@@ -128,5 +128,31 @@
       "transmission": "오토"
     },
     "added_at": "2026-12-16T05:32:42.808573"
+  },
+  {
+    "car": {
+      "brand": "Chevrolet",
+      "model": "Trax",
+      "trim": "1.2 ACTIV",
+      "external_id": "43274379",
+      "year": 2023,
+      "month": 6,
+      "mileage_km": 29293,
+      "cc": 1198,
+      "hp": 139,
+      "fuel_code": "petrol",
+      "price": 20100000,
+      "specs": "1198 см³, 139 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43274379",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4327/43274379_001.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43274379_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43274379_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43274379_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "added_at": "2026-12-17T04:09:50.101389"
   }
 ]

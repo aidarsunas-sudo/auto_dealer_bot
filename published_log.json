@@ -21101,7 +21101,9 @@
   },
   "https://fem.encar.com/cars/detail/43274379": {
     "first_seen": "2026-12-05T15:03:20",
-    "posted_at": null
+    "posted_at": "2026-12-17T04:09:50",
+    "brand": "Chevrolet",
+    "model": "Trax"
   },
   "https://fem.encar.com/cars/detail/43288608": {
     "first_seen": "2026-12-05T15:03:20",

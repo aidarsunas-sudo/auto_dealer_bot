@@ -408992,3 +408992,343 @@ Call log:
 2026-12-19 16:24:40,549 [INFO] Уведомление об ошибке отправлено администратору
 2026-12-19 16:24:40,550 [INFO] yandex_queue: рано — интервал ещё не прошёл
 2026-12-19 16:24:40,550 [INFO] === Готово: опубликовано 0 постов ===
+2026-12-19 20:46:40,976 [INFO] === Запуск main_pipeline ===
+2026-12-19 20:46:42,122 [ERROR] VK_TOKEN не рабочий — публикация в VK в этом прогоне будет проваливаться: VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:46:42,740 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-19 20:46:44,831 [INFO] registry: сверка с каналом за 7 сут.: постов 8, записано 0
+2026-12-19 20:46:45,546 [INFO] Получены свежие курсы ЦБ: EUR=89.38 USD=83.45 KRW(за 1000)=61.82
+2026-12-19 20:46:45,547 [INFO] Режим поиска: both
+2026-12-19 20:46:45,547 [INFO] ── Целевая модель: Audi Q3 (kbchachacha) ──
+2026-12-19 20:46:45,547 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:46:46,754 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:46:46,754 [INFO] kbchachacha: Audi Q3 -> найдено 0 (после фильтров)
+2026-12-19 20:46:46,754 [INFO] ── Целевая модель: Audi Q3 (encar) ──
+2026-12-19 20:46:46,764 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:46:47,294 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-19 20:46:47,295 [INFO] ── Целевая модель: Audi Q3 (charancha) ──
+2026-12-19 20:46:47,818 [INFO] charancha: Audi Q3 -> найдено 1 (после фильтров)
+2026-12-19 20:46:47,819 [INFO] ── Целевая модель: Audi Q3 (onbid) ──
+2026-12-19 20:46:50,280 [INFO] onbid: Audi Q3 -> найдено 0 (после фильтров)
+2026-12-19 20:46:50,281 [INFO] ── Целевая модель: Volkswagen Tiguan (kbchachacha) ──
+2026-12-19 20:46:50,282 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:46:51,082 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:46:51,082 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:46:51,880 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:46:51,880 [INFO] kbchachacha: Volkswagen Tiguan -> найдено 0 (после фильтров)
+2026-12-19 20:46:51,880 [INFO] ── Целевая модель: Volkswagen Tiguan (encar) ──
+2026-12-19 20:46:51,885 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:46:51,885 [INFO] ── Целевая модель: Volkswagen Tiguan (charancha) ──
+2026-12-19 20:46:52,548 [INFO] charancha: Volkswagen Tiguan -> найдено 0 (после фильтров)
+2026-12-19 20:46:52,549 [INFO] ── Целевая модель: Volkswagen Tiguan (onbid) ──
+2026-12-19 20:46:55,011 [INFO] onbid: Volkswagen Tiguan -> найдено 0 (после фильтров)
+2026-12-19 20:46:55,012 [INFO] ── Целевая модель: Kia K3 (kbchachacha) ──
+2026-12-19 20:46:55,012 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:46:55,390 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:46:55,391 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:46:56,290 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:46:56,290 [INFO] kbchachacha: Kia K3 -> найдено 0 (после фильтров)
+2026-12-19 20:46:56,290 [INFO] ── Целевая модель: Kia K3 (encar) ──
+2026-12-19 20:46:56,295 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:46:56,295 [INFO] ── Целевая модель: Kia K3 (charancha) ──
+2026-12-19 20:46:58,644 [INFO] charancha: Kia K3 -> найдено 5 (после фильтров)
+2026-12-19 20:46:58,645 [INFO] ── Целевая модель: Kia K3 (onbid) ──
+2026-12-19 20:47:01,115 [INFO] onbid: Kia K3 -> найдено 0 (после фильтров)
+2026-12-19 20:47:01,116 [INFO] ── Целевая модель: Kia K5 (kbchachacha) ──
+2026-12-19 20:47:01,116 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:01,619 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:01,619 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:02,414 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:02,414 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:02,799 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:02,799 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:03,185 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:03,185 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:03,961 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:03,961 [INFO] kbchachacha: Kia K5 -> найдено 0 (после фильтров)
+2026-12-19 20:47:03,961 [INFO] ── Целевая модель: Kia K5 (encar) ──
+2026-12-19 20:47:03,966 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:03,966 [INFO] ── Целевая модель: Kia K5 (charancha) ──
+2026-12-19 20:47:09,085 [INFO] charancha: Kia K5 -> найдено 9 (после фильтров)
+2026-12-19 20:47:09,086 [INFO] ── Целевая модель: Kia K5 (onbid) ──
+2026-12-19 20:47:11,401 [INFO] onbid: Kia K5 -> найдено 0 (после фильтров)
+2026-12-19 20:47:11,402 [INFO] ── Целевая модель: Hyundai Sonata (kbchachacha) ──
+2026-12-19 20:47:11,403 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:11,796 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:11,796 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:12,589 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:12,589 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:13,414 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:13,414 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:14,200 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:14,200 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:14,594 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:14,595 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:14,973 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:14,973 [INFO] kbchachacha: Hyundai Sonata -> найдено 0 (после фильтров)
+2026-12-19 20:47:14,973 [INFO] ── Целевая модель: Hyundai Sonata (encar) ──
+2026-12-19 20:47:14,978 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:14,979 [INFO] ── Целевая модель: Hyundai Sonata (charancha) ──
+2026-12-19 20:47:20,854 [INFO] charancha: Hyundai Sonata -> найдено 5 (после фильтров)
+2026-12-19 20:47:20,855 [INFO] ── Целевая модель: Hyundai Sonata (onbid) ──
+2026-12-19 20:47:23,151 [INFO] onbid: Hyundai Sonata -> найдено 0 (после фильтров)
+2026-12-19 20:47:23,152 [INFO] ── Целевая модель: Kia Tasman (kbchachacha) ──
+2026-12-19 20:47:23,152 [INFO] kbchachacha: Kia Tasman -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:47:23,152 [INFO] ── Целевая модель: Kia Tasman (encar) ──
+2026-12-19 20:47:23,158 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:23,158 [INFO] ── Целевая модель: Kia Tasman (charancha) ──
+2026-12-19 20:47:23,159 [INFO] ── Целевая модель: Kia Tasman (onbid) ──
+2026-12-19 20:47:25,628 [INFO] onbid: Kia Tasman -> найдено 0 (после фильтров)
+2026-12-19 20:47:25,629 [INFO] ── Целевая модель: Hyundai Venue (kbchachacha) ──
+2026-12-19 20:47:25,630 [INFO] kbchachacha: Hyundai Venue -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:47:25,630 [INFO] ── Целевая модель: Hyundai Venue (encar) ──
+2026-12-19 20:47:25,635 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:25,636 [INFO] ── Целевая модель: Hyundai Venue (charancha) ──
+2026-12-19 20:47:25,636 [INFO] ── Целевая модель: Hyundai Venue (onbid) ──
+2026-12-19 20:47:28,078 [INFO] onbid: Hyundai Venue -> найдено 0 (после фильтров)
+2026-12-19 20:47:28,079 [INFO] ── Целевая модель: Hyundai Casper (kbchachacha) ──
+2026-12-19 20:47:28,079 [INFO] kbchachacha: Hyundai Casper -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:47:28,080 [INFO] ── Целевая модель: Hyundai Casper (encar) ──
+2026-12-19 20:47:28,085 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:28,085 [INFO] ── Целевая модель: Hyundai Casper (charancha) ──
+2026-12-19 20:47:28,085 [INFO] ── Целевая модель: Hyundai Casper (onbid) ──
+2026-12-19 20:47:30,132 [INFO] onbid: Hyundai Casper -> найдено 0 (после фильтров)
+2026-12-19 20:47:30,133 [INFO] ── Целевая модель: Kia Ray (kbchachacha) ──
+2026-12-19 20:47:30,134 [INFO] kbchachacha: Kia Ray -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:47:30,134 [INFO] ── Целевая модель: Kia Ray (encar) ──
+2026-12-19 20:47:30,138 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:30,139 [INFO] ── Целевая модель: Kia Ray (charancha) ──
+2026-12-19 20:47:30,139 [INFO] ── Целевая модель: Kia Ray (onbid) ──
+2026-12-19 20:47:33,252 [INFO] onbid: Kia Ray -> найдено 0 (после фильтров)
+2026-12-19 20:47:33,253 [INFO] ── Целевая модель: Hyundai IONIQ 5 (kbchachacha) ──
+2026-12-19 20:47:33,254 [INFO] kbchachacha: Hyundai IONIQ 5 -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:47:33,254 [INFO] ── Целевая модель: Hyundai IONIQ 5 (encar) ──
+2026-12-19 20:47:33,259 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:33,259 [INFO] ── Целевая модель: Hyundai IONIQ 5 (charancha) ──
+2026-12-19 20:47:33,259 [INFO] ── Целевая модель: Hyundai IONIQ 5 (onbid) ──
+2026-12-19 20:47:36,567 [INFO] onbid: Hyundai IONIQ 5 -> найдено 0 (после фильтров)
+2026-12-19 20:47:36,568 [INFO] ── Целевая модель: Kia EV9 (kbchachacha) ──
+2026-12-19 20:47:36,568 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:37,342 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:37,342 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:37,726 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:37,726 [INFO] kbchachacha: Kia EV9 -> найдено 0 (после фильтров)
+2026-12-19 20:47:37,726 [INFO] ── Целевая модель: Kia EV9 (encar) ──
+2026-12-19 20:47:37,731 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:37,732 [INFO] ── Целевая модель: Kia EV9 (charancha) ──
+2026-12-19 20:47:38,150 [INFO] charancha: Kia EV9 -> найдено 1 (после фильтров)
+2026-12-19 20:47:38,151 [INFO] ── Целевая модель: Kia EV9 (onbid) ──
+2026-12-19 20:47:40,229 [INFO] onbid: Kia EV9 -> найдено 0 (после фильтров)
+2026-12-19 20:47:40,230 [INFO] ── Целевая модель: Genesis GV60 (kbchachacha) ──
+2026-12-19 20:47:40,231 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:40,610 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:40,610 [INFO] kbchachacha: Genesis GV60 -> найдено 0 (после фильтров)
+2026-12-19 20:47:40,610 [INFO] ── Целевая модель: Genesis GV60 (encar) ──
+2026-12-19 20:47:40,615 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:40,615 [INFO] ── Целевая модель: Genesis GV60 (charancha) ──
+2026-12-19 20:47:41,123 [INFO] charancha: Genesis GV60 -> найдено 1 (после фильтров)
+2026-12-19 20:47:41,124 [INFO] ── Целевая модель: Genesis GV60 (onbid) ──
+2026-12-19 20:47:43,201 [INFO] onbid: Genesis GV60 -> найдено 0 (после фильтров)
+2026-12-19 20:47:43,202 [INFO] ── Целевая модель: BYD SEALION 7 (kbchachacha) ──
+2026-12-19 20:47:43,202 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:43,992 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:43,992 [INFO] kbchachacha: BYD SEALION 7 -> найдено 0 (после фильтров)
+2026-12-19 20:47:43,992 [INFO] ── Целевая модель: BYD SEALION 7 (encar) ──
+2026-12-19 20:47:43,997 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:43,997 [INFO] ── Целевая модель: BYD SEALION 7 (charancha) ──
+2026-12-19 20:47:43,998 [INFO] ── Целевая модель: BYD SEALION 7 (onbid) ──
+2026-12-19 20:47:47,369 [INFO] onbid: BYD SEALION 7 -> найдено 0 (после фильтров)
+2026-12-19 20:47:47,370 [INFO] ── Целевая модель: Kia Sportage (kbchachacha) ──
+2026-12-19 20:47:47,371 [INFO] kbchachacha: Kia Sportage -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:47:47,371 [INFO] ── Целевая модель: Kia Sportage (encar) ──
+2026-12-19 20:47:47,375 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:47,376 [INFO] ── Целевая модель: Kia Sportage (charancha) ──
+2026-12-19 20:47:47,376 [INFO] ── Целевая модель: Kia Sportage (onbid) ──
+2026-12-19 20:47:49,415 [INFO] onbid: Kia Sportage -> найдено 0 (после фильтров)
+2026-12-19 20:47:49,416 [INFO] ── Целевая модель: Renault QM6 (kbchachacha) ──
+2026-12-19 20:47:49,416 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:49,797 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:49,797 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:50,180 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:50,180 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:50,572 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:50,572 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:51,367 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:51,367 [INFO] kbchachacha: Renault QM6 -> найдено 0 (после фильтров)
+2026-12-19 20:47:51,367 [INFO] ── Целевая модель: Renault QM6 (encar) ──
+2026-12-19 20:47:51,372 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:51,373 [INFO] ── Целевая модель: Renault QM6 (charancha) ──
+2026-12-19 20:47:53,688 [INFO] charancha: Renault QM6 -> найдено 2 (после фильтров)
+2026-12-19 20:47:53,689 [INFO] ── Целевая модель: Renault QM6 (onbid) ──
+2026-12-19 20:47:56,777 [INFO] onbid: Renault QM6 -> найдено 0 (после фильтров)
+2026-12-19 20:47:56,779 [INFO] ── Целевая модель: Renault SM6 (kbchachacha) ──
+2026-12-19 20:47:56,779 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:47:57,166 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:47:57,166 [INFO] kbchachacha: Renault SM6 -> найдено 0 (после фильтров)
+2026-12-19 20:47:57,166 [INFO] ── Целевая модель: Renault SM6 (encar) ──
+2026-12-19 20:47:57,171 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:47:57,171 [INFO] ── Целевая модель: Renault SM6 (charancha) ──
+2026-12-19 20:47:58,498 [INFO] charancha: Renault SM6 -> найдено 2 (после фильтров)
+2026-12-19 20:47:58,499 [INFO] ── Целевая модель: Renault SM6 (onbid) ──
+2026-12-19 20:48:00,950 [INFO] onbid: Renault SM6 -> найдено 0 (после фильтров)
+2026-12-19 20:48:00,951 [INFO] ── Целевая модель: Chevrolet Malibu (kbchachacha) ──
+2026-12-19 20:48:00,951 [INFO] kbchachacha: Chevrolet Malibu -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:48:00,951 [INFO] ── Целевая модель: Chevrolet Malibu (encar) ──
+2026-12-19 20:48:00,956 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:48:00,957 [INFO] ── Целевая модель: Chevrolet Malibu (charancha) ──
+2026-12-19 20:48:00,957 [INFO] ── Целевая модель: Chevrolet Malibu (onbid) ──
+2026-12-19 20:48:03,044 [INFO] onbid: Chevrolet Malibu -> найдено 0 (после фильтров)
+2026-12-19 20:48:03,045 [INFO] ── Целевая модель: Chevrolet Spark (kbchachacha) ──
+2026-12-19 20:48:03,046 [INFO] kbchachacha: Chevrolet Spark -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:48:03,046 [INFO] ── Целевая модель: Chevrolet Spark (encar) ──
+2026-12-19 20:48:03,050 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:48:03,051 [INFO] ── Целевая модель: Chevrolet Spark (charancha) ──
+2026-12-19 20:48:03,051 [INFO] ── Целевая модель: Chevrolet Spark (onbid) ──
+2026-12-19 20:48:05,075 [INFO] onbid: Chevrolet Spark -> найдено 0 (после фильтров)
+2026-12-19 20:48:05,076 [INFO] ── Целевая модель: Chevrolet Trax (kbchachacha) ──
+2026-12-19 20:48:05,077 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:48:05,857 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:48:05,857 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:48:06,241 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:48:06,241 [INFO] kbchachacha: Chevrolet Trax -> найдено 0 (после фильтров)
+2026-12-19 20:48:06,241 [INFO] ── Целевая модель: Chevrolet Trax (encar) ──
+2026-12-19 20:48:06,246 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:48:06,246 [INFO] ── Целевая модель: Chevrolet Trax (charancha) ──
+2026-12-19 20:48:07,501 [INFO] charancha: Chevrolet Trax -> найдено 0 (после фильтров)
+2026-12-19 20:48:07,502 [INFO] ── Целевая модель: Chevrolet Trax (onbid) ──
+2026-12-19 20:48:09,823 [INFO] onbid: Chevrolet Trax -> найдено 0 (после фильтров)
+2026-12-19 20:48:09,824 [INFO] ── Целевая модель: Chevrolet Trailblazer (kbchachacha) ──
+2026-12-19 20:48:09,825 [INFO] kbchachacha: Chevrolet Trailblazer -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:48:09,825 [INFO] ── Целевая модель: Chevrolet Trailblazer (encar) ──
+2026-12-19 20:48:09,843 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:48:09,843 [INFO] ── Целевая модель: Chevrolet Trailblazer (charancha) ──
+2026-12-19 20:48:09,843 [INFO] ── Целевая модель: Chevrolet Trailblazer (onbid) ──
+2026-12-19 20:48:11,896 [INFO] onbid: Chevrolet Trailblazer -> найдено 0 (после фильтров)
+2026-12-19 20:48:11,897 [INFO] ── Целевая модель: Mini Countryman (kbchachacha) ──
+2026-12-19 20:48:11,897 [INFO] kbchachacha: Mini Countryman -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:48:11,897 [INFO] ── Целевая модель: Mini Countryman (encar) ──
+2026-12-19 20:48:11,902 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:48:11,903 [INFO] ── Целевая модель: Mini Countryman (charancha) ──
+2026-12-19 20:48:11,903 [INFO] ── Целевая модель: Mini Countryman (onbid) ──
+2026-12-19 20:48:14,198 [INFO] onbid: Mini Countryman -> найдено 0 (после фильтров)
+2026-12-19 20:48:14,199 [INFO] ── Целевая модель: Mini Clubman (kbchachacha) ──
+2026-12-19 20:48:14,199 [INFO] kbchachacha: Mini Clubman -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:48:14,199 [INFO] ── Целевая модель: Mini Clubman (encar) ──
+2026-12-19 20:48:14,204 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:48:14,205 [INFO] ── Целевая модель: Mini Clubman (charancha) ──
+2026-12-19 20:48:14,205 [INFO] ── Целевая модель: Mini Clubman (onbid) ──
+2026-12-19 20:48:16,433 [INFO] onbid: Mini Clubman -> найдено 0 (после фильтров)
+2026-12-19 20:48:16,434 [INFO] ── Целевая модель: Mini Convertible (kbchachacha) ──
+2026-12-19 20:48:16,435 [INFO] kbchachacha: Mini Convertible -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-19 20:48:16,435 [INFO] ── Целевая модель: Mini Convertible (encar) ──
+2026-12-19 20:48:16,439 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:48:16,440 [INFO] ── Целевая модель: Mini Convertible (charancha) ──
+2026-12-19 20:48:16,440 [INFO] ── Целевая модель: Mini Convertible (onbid) ──
+2026-12-19 20:48:18,870 [INFO] onbid: Mini Convertible -> найдено 0 (после фильтров)
+2026-12-19 20:48:18,871 [INFO] ── Целевая модель: Peugeot 3008 (kbchachacha) ──
+2026-12-19 20:48:18,872 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:48:19,278 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:48:19,278 [INFO] kbchachacha: Peugeot 3008 -> найдено 0 (после фильтров)
+2026-12-19 20:48:19,278 [INFO] ── Целевая модель: Peugeot 3008 (encar) ──
+2026-12-19 20:48:19,283 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:48:19,283 [INFO] ── Целевая модель: Peugeot 3008 (charancha) ──
+2026-12-19 20:48:19,701 [INFO] charancha: Peugeot 3008 -> найдено 0 (после фильтров)
+2026-12-19 20:48:19,702 [INFO] ── Целевая модель: Peugeot 3008 (onbid) ──
+2026-12-19 20:48:22,755 [INFO] onbid: Peugeot 3008 -> найдено 0 (после фильтров)
+2026-12-19 20:48:22,756 [INFO] ── Целевая модель: Peugeot 5008 (kbchachacha) ──
+2026-12-19 20:48:22,756 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:48:23,137 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:48:23,137 [INFO] kbchachacha: Peugeot 5008 -> найдено 0 (после фильтров)
+2026-12-19 20:48:23,137 [INFO] ── Целевая модель: Peugeot 5008 (encar) ──
+2026-12-19 20:48:23,142 [WARNING] ⚠️ Encar: снимок устарел (возраст 99 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-19 20:48:23,142 [INFO] ── Целевая модель: Peugeot 5008 (charancha) ──
+2026-12-19 20:48:23,540 [INFO] charancha: Peugeot 5008 -> найдено 0 (после фильтров)
+2026-12-19 20:48:23,541 [INFO] ── Целевая модель: Peugeot 5008 (onbid) ──
+2026-12-19 20:48:25,573 [INFO] onbid: Peugeot 5008 -> найдено 0 (после фильтров)
+2026-12-19 20:48:25,574 [INFO] filter_year_range (target_collector): отброшено 3 объявлений вне диапазона года 2022-2023 (или без года)
+2026-12-19 20:48:25,575 [INFO] broad_search: сегмент этого прогона — мощнее / бизнес-класс (140-160 л.с.) (3/4)
+2026-12-19 20:48:25,575 [INFO] ── Широкий поиск: kbchachacha (hp в [140, 160]) ──
+2026-12-19 20:48:25,575 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-19 20:48:26,369 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-19 20:48:26,369 [INFO] kbchachacha (broad): найдено 0 машин с hp в [140, 160]
+2026-12-19 20:48:26,370 [INFO] ── Широкий поиск: encar (hp в [140, 160]) ──
+2026-12-19 20:48:26,370 [INFO] encar: широкий поиск в режиме снимка не поддерживается (снимок собирается по target_models.json) — пропуск
+2026-12-19 20:48:26,370 [INFO] ── Широкий поиск: charancha (hp в [140, 160]) ──
+2026-12-19 20:48:30,632 [INFO] charancha (broad): найдено 1 машин с hp в [140, 160]
+2026-12-19 20:48:30,633 [INFO] ── Широкий поиск: onbid (hp в [140, 160]) ──
+2026-12-19 20:48:46,728 [INFO] onbid (broad): найдено 1 машин с hp в [140, 160]
+2026-12-19 20:48:46,729 [INFO] filter_year_range (broad_collector): отброшено 2 объявлений вне диапазона года 2022-2023 (или без года)
+2026-12-19 20:48:46,730 [WARNING] check_source_health: Источник(и) не дали НИ ОДНОГО объявления за этот прогон main_pipeline.py (targeted+broad суммарно): kbchachacha, encar, onbid. Похоже на 'тихую смерть' резолвера/поиска — см. FINAL_STATE.md про инцидент 2026-07-20 (kbchachacha/charancha молчали неделями незамеченными).
+2026-12-19 20:48:47,303 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-19 20:48:47,323 [INFO] Найдено 23 объявлений, кандидатов на публикацию (новые, не старше 14 дн., пробег до 40000 км, ещё не опубликованные): 3
+2026-12-19 20:48:47,323 [INFO] Пре-фильтр причины отсева: {'missing:hp+fuel_code': 2}
+2026-12-19 20:48:47,323 [INFO] Пре-фильтр: убрано 2 из 3 кандидатов (нет данных для цены / < 3 фото / нечитаемый заголовок)
+2026-12-19 20:48:47,326 [WARNING] render_post(lead) Renault QM6: курс покупки 15.2 ₩/₽ обновлялся 2026-12-10 (9 дн. назад, порог 7) — проверьте и обновите KRW_PER_RUB и KRW_PER_RUB_UPDATED
+2026-12-19 20:48:47,326 [WARNING] check_price_vs_new_krw: модель 'Renault QM6' не распознана в model_specs.py — не могу проверить цену 23,250,000 ₩ относительно цены нового
+2026-12-19 20:49:18,962 [INFO] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 20:49:18,975 [INFO] tts_generator: текст подводки сгенерирован (вариант 1, 55 слов, 435 вх. + 173 исх. токенов)
+2026-12-19 20:49:18,975 [INFO] tts_generator: пробую озвучку через edge
+2026-12-19 20:49:30,216 [WARNING] tts_generator: edge-tts не смог синтезировать речь (попытка 1/4, голос ru-RU-DmitryNeural): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+2026-12-19 20:49:43,163 [WARNING] tts_generator: edge-tts не смог синтезировать речь (попытка 2/4, голос ru-RU-DmitryNeural): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+2026-12-19 20:50:13,706 [INFO] tts_generator: edge-tts сработал с попытки 3 (голос ru-RU-SvetlanaNeural)
+2026-12-19 20:50:13,706 [INFO] tts_generator: озвучка готова (edge)
+2026-12-19 20:50:45,967 [INFO] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 20:50:45,968 [INFO] tts_generator: текст подводки сгенерирован (вариант 1, 38 слов, 435 вх. + 119 исх. токенов)
+2026-12-19 20:50:45,968 [INFO] tts_generator: пробую озвучку через edge
+2026-12-19 20:50:57,266 [WARNING] tts_generator: edge-tts не смог синтезировать речь (попытка 1/4, голос ru-RU-DmitryNeural): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+2026-12-19 20:51:10,182 [WARNING] tts_generator: edge-tts не смог синтезировать речь (попытка 2/4, голос ru-RU-DmitryNeural): The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+2026-12-19 20:51:33,826 [INFO] tts_generator: edge-tts сработал с попытки 3 (голос ru-RU-SvetlanaNeural)
+2026-12-19 20:51:33,826 [INFO] tts_generator: озвучка готова (edge)
+2026-12-19 20:51:43,455 [ERROR] ❌ Telegram вернул ошибку (sendMediaGroup): 400 — {"ok":false,"error_code":400,"description":"Bad Request: failed to send message #6 with the error message \"WEBPAGE_MEDIA_EMPTY\""}
+2026-12-19 20:51:43,456 [ERROR] Публикация в Telegram заблокирована — не удалось прикрепить фото
+2026-12-19 20:51:44,438 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:51:46,377 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:51:48,301 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:51:48,302 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5285-7945-8557-9711a387d935.jpg за 3 попыток(и)
+2026-12-19 20:51:49,030 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:51:50,992 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:51:53,104 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:51:53,105 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5289-78ca-882a-4885dfada393.jpg за 3 попыток(и)
+2026-12-19 20:51:53,828 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:51:55,819 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:51:57,789 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:51:57,790 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-528d-7879-aded-69df0d12e055.jpg за 3 попыток(и)
+2026-12-19 20:51:58,962 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:00,677 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:02,686 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:02,687 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5291-74a6-b586-74fa2556779b.jpg за 3 попыток(и)
+2026-12-19 20:52:03,819 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:05,798 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:07,934 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:07,935 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5295-7044-a086-f6016894d70a.jpg за 3 попыток(и)
+2026-12-19 20:52:08,652 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:10,374 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:12,092 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:12,093 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5299-713f-b4b6-346d4ab5b958.jpg за 3 попыток(и)
+2026-12-19 20:52:12,837 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:14,570 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:16,551 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:16,552 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-529d-7384-818c-9ba3d18218ac.jpg за 3 попыток(и)
+2026-12-19 20:52:17,296 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:19,286 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:21,024 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:21,025 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-52a1-7264-91e8-929f4e29f323.jpg за 3 попыток(и)
+2026-12-19 20:52:22,039 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:23,783 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:25,513 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:25,514 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-52a4-7b77-8a0e-3b461ad8ba2c.jpg за 3 попыток(и)
+2026-12-19 20:52:26,232 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:28,383 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:30,112 [ERROR] VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:30,113 [ERROR] VK: не удалось прикрепить фото https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-52a8-73ff-a910-9245640fd9c7.jpg за 3 попыток(и)
+2026-12-19 20:52:30,113 [WARNING] VK: не удалось прикрепить 10/10 фото после ретраев: ['https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5285-7945-8557-9711a387d935.jpg', 'https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5289-78ca-882a-4885dfada393.jpg', 'https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-528d-7879-aded-69df0d12e055.jpg', 'https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5291-74a6-b586-74fa2556779b.jpg', 'https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5295-7044-a086-f6016894d70a.jpg', 'https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-5299-713f-b4b6-346d4ab5b958.jpg', 'https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-529d-7384-818c-9ba3d18218ac.jpg', 'https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-52a1-7264-91e8-929f4e29f323.jpg', 'https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-52a4-7b77-8a0e-3b461ad8ba2c.jpg', 'https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a26270-52a8-73ff-a910-9245640fd9c7.jpg']
+2026-12-19 20:52:30,113 [ERROR] VK: успешных фото 0 < порога MIN_PHOTOS_FOR_POST=3 — публикация заблокирована
+2026-12-19 20:52:30,113 [WARNING] Не удалось опубликовать в VK — Telegram это не затрагивает
+2026-12-19 20:52:30,113 [INFO] VK: пробую опубликовать видео отдельным постом, раз основной пост не вышел
+2026-12-19 20:52:30,838 [ERROR] VK API video.save: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:30,839 [WARNING] VK: не удалось прикрепить видео /tmp/video_gen_hgg8n_ur/horizontal_final.mp4 — публикую пост без видео (текст/фото это не блокирует)
+2026-12-19 20:52:31,558 [ERROR] VK API wall.post: ошибка 2222 — API quota exceeded
+2026-12-19 20:52:31,559 [WARNING] VK: не удалось опубликовать видео и отдельным постом тоже
+2026-12-19 20:52:33,854 [INFO] ✅ Видео успешно отправлено в Telegram
+2026-12-19 20:52:34,349 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-19 20:52:34,350 [INFO] yandex_queue: рано — интервал ещё не прошёл
+2026-12-19 20:52:34,350 [INFO] === Готово: опубликовано 0 постов ===

@@ -21161,7 +21161,9 @@
   },
   "https://fem.encar.com/cars/detail/43330249": {
     "first_seen": "2026-12-10T18:49:30",
-    "posted_at": null
+    "posted_at": "2026-12-20T11:30:06",
+    "brand": "Kia",
+    "model": "K3"
   },
   "https://fem.encar.com/cars/detail/43332450": {
     "first_seen": "2026-12-10T18:49:30",
@@ -21221,7 +21223,9 @@
   },
   "https://fem.encar.com/cars/detail/43307019": {
     "first_seen": "2026-12-10T18:49:30",
-    "posted_at": null
+    "posted_at": "2026-12-20T11:33:11",
+    "brand": "Kia",
+    "model": "K5"
   },
   "https://fem.encar.com/cars/detail/43304382": {
     "first_seen": "2026-12-10T18:49:30",
@@ -21535,6 +21539,198 @@
   },
   "https://fem.encar.com/cars/detail/43354179": {
     "first_seen": "2026-12-16T05:30:24",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43364527": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43362406": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43377063": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43375214": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43365376": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43369136": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43371159": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43369572": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43375021": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43374537": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43368142": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43361589": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43371960": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43364482": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43370761": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43361637": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43253160": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43246991": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43354696": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43373641": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43372526": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43366419": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43379011": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43377477": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43377601": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43373691": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43377020": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43375378": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43365381": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43353682": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43377535": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43372568": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43375999": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43367417": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43372082": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43369129": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43380683": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43375921": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43375504": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43365099": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43364181": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43369172": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43369170": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43365156": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43369567": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43364945": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43365414": {
+    "first_seen": "2026-12-20T11:29:48",
+    "posted_at": null
+  },
+  "https://fem.encar.com/cars/detail/43367239": {
+    "first_seen": "2026-12-20T11:29:48",
     "posted_at": null
   }
 }

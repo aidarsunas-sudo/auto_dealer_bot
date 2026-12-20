@@ -1,162 +1,6 @@
 [
   {
     "car": {
-      "brand": "Kia",
-      "model": "K3",
-      "trim": "1.6",
-      "external_id": "43102253",
-      "year": 2023,
-      "month": 7,
-      "mileage_km": 18194,
-      "cc": 1598,
-      "hp": 123,
-      "fuel_code": "petrol",
-      "price": 21300000,
-      "specs": "1598 см³, 123 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43102253",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture09/pic4309/43095490_001.jpg",
-        "https://ci.encar.com/carpicture09/pic4309/43095490_003.jpg",
-        "https://ci.encar.com/carpicture09/pic4309/43095490_004.jpg",
-        "https://ci.encar.com/carpicture09/pic4309/43095490_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "published_at": "2026-12-13T20:50:08.443836"
-  },
-  {
-    "car": {
-      "brand": "Kia",
-      "model": "K5",
-      "trim": "2.0",
-      "external_id": "43255677",
-      "year": 2022,
-      "month": 11,
-      "mileage_km": 32538,
-      "cc": 1999,
-      "hp": 160,
-      "fuel_code": "petrol",
-      "price": 24500000,
-      "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43255677",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4325/43255677_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43255677_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43255677_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43255677_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "published_at": "2026-12-13T20:51:57.478298"
-  },
-  {
-    "car": {
-      "brand": "Chevrolet",
-      "model": "Trax",
-      "trim": "1.2 RS",
-      "external_id": "43250469",
-      "year": 2023,
-      "month": 9,
-      "mileage_km": 38598,
-      "cc": 1198,
-      "hp": 139,
-      "fuel_code": "petrol",
-      "price": 20900000,
-      "specs": "1198 см³, 139 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43250469",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4325/43250469_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43250469_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43250469_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43250469_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "published_at": "2026-12-14T11:54:17.088320"
-  },
-  {
-    "car": {
-      "brand": "Hyundai",
-      "model": "Sonata",
-      "trim": "2.0",
-      "external_id": "43241952",
-      "year": 2022,
-      "month": 5,
-      "mileage_km": 38520,
-      "cc": 1999,
-      "hp": 160,
-      "fuel_code": "petrol",
-      "price": 16500000,
-      "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43241952",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture04/pic4324/43241952_001.jpg",
-        "https://ci.encar.com/carpicture04/pic4324/43241952_003.jpg",
-        "https://ci.encar.com/carpicture04/pic4324/43241952_004.jpg",
-        "https://ci.encar.com/carpicture04/pic4324/43241952_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "published_at": "2026-12-15T09:21:38.069363"
-  },
-  {
-    "car": {
-      "brand": "Kia",
-      "model": "K3",
-      "trim": "1.6",
-      "external_id": "43251436",
-      "year": 2022,
-      "month": 11,
-      "mileage_km": 30405,
-      "cc": 1598,
-      "hp": 123,
-      "fuel_code": "petrol",
-      "price": 16700000,
-      "specs": "1598 см³, 123 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43251436",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4325/43251436_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43251436_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43251436_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43251436_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "published_at": "2026-12-16T05:32:24.794725"
-  },
-  {
-    "car": {
-      "brand": "Kia",
-      "model": "K5",
-      "trim": "2.0",
-      "external_id": "43252928",
-      "year": 2023,
-      "month": 10,
-      "mileage_km": 20000,
-      "cc": 1999,
-      "hp": 160,
-      "fuel_code": "petrol",
-      "price": 28500000,
-      "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43252928",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4325/43252928_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43252928_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43252928_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43252928_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "published_at": "2026-12-16T05:32:42.809041"
-  },
-  {
-    "car": {
       "brand": "Chevrolet",
       "model": "Trax",
       "trim": "1.2 ACTIV",
@@ -180,5 +24,57 @@
       "transmission": "오토"
     },
     "published_at": "2026-12-17T04:09:50.158373"
+  },
+  {
+    "car": {
+      "brand": "Kia",
+      "model": "K3",
+      "trim": "1.6",
+      "external_id": "43330249",
+      "year": 2022,
+      "month": 4,
+      "mileage_km": 28476,
+      "cc": 1598,
+      "hp": 123,
+      "fuel_code": "petrol",
+      "price": 14500000,
+      "specs": "1598 см³, 123 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43330249",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture03/pic4333/43330249_027.jpg",
+        "https://ci.encar.com/carpicture03/pic4333/43330249_003.jpg",
+        "https://ci.encar.com/carpicture03/pic4333/43330249_004.jpg",
+        "https://ci.encar.com/carpicture03/pic4333/43330249_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "published_at": "2026-12-20T11:30:06.828682"
+  },
+  {
+    "car": {
+      "brand": "Kia",
+      "model": "K5",
+      "trim": "2.0",
+      "external_id": "43307019",
+      "year": 2023,
+      "month": 7,
+      "mileage_km": 29220,
+      "cc": 1999,
+      "hp": 160,
+      "fuel_code": "petrol",
+      "price": 21000000,
+      "specs": "1999 см³, 160 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43307019",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4330/43307019_001.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43307019_003.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43307019_004.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43307019_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "published_at": "2026-12-20T11:33:11.094824"
   }
 ]

@@ -21257,7 +21257,9 @@
   },
   "https://fem.encar.com/cars/detail/43313314": {
     "first_seen": "2026-12-10T18:49:30",
-    "posted_at": null
+    "posted_at": "2026-12-20T16:41:45",
+    "brand": "Hyundai",
+    "model": "Sonata"
   },
   "https://fem.encar.com/cars/detail/43301713": {
     "first_seen": "2026-12-10T18:49:30",
@@ -21307,7 +21309,9 @@
   },
   "https://fem.encar.com/cars/detail/43304324": {
     "first_seen": "2026-12-10T18:49:30",
-    "posted_at": null
+    "posted_at": "2026-12-20T16:42:02",
+    "brand": "Renault",
+    "model": "QM6"
   },
   "https://fem.encar.com/cars/detail/43332691": {
     "first_seen": "2026-12-10T18:49:30",

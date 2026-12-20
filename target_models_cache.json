@@ -457,7 +457,7 @@
   },
   "kbchachacha:Kia:Tasman": {
     "result": null,
-    "resolved_at": "2026-12-13T20:43:48"
+    "resolved_at": "2026-12-20T20:59:24"
   },
   "encar:Kia:Tasman": {
     "result": null,
@@ -465,11 +465,11 @@
   },
   "charancha:Kia:Tasman": {
     "result": null,
-    "resolved_at": "2026-12-13T20:43:49"
+    "resolved_at": "2026-12-20T20:59:25"
   },
   "kbchachacha:Hyundai:Venue": {
     "result": null,
-    "resolved_at": "2026-12-13T20:44:14"
+    "resolved_at": "2026-12-20T20:59:50"
   },
   "encar:Hyundai:Venue": {
     "result": null,
@@ -477,11 +477,11 @@
   },
   "charancha:Hyundai:Venue": {
     "result": null,
-    "resolved_at": "2026-12-13T20:44:15"
+    "resolved_at": "2026-12-20T20:59:51"
   },
   "kbchachacha:Hyundai:Casper": {
     "result": null,
-    "resolved_at": "2026-12-13T20:44:39"
+    "resolved_at": "2026-12-20T21:00:15"
   },
   "encar:Hyundai:Casper": {
     "result": null,
@@ -489,11 +489,11 @@
   },
   "charancha:Hyundai:Casper": {
     "result": null,
-    "resolved_at": "2026-12-13T20:44:40"
+    "resolved_at": "2026-12-20T21:00:16"
   },
   "kbchachacha:Kia:Ray": {
     "result": null,
-    "resolved_at": "2026-12-13T20:45:05"
+    "resolved_at": "2026-12-20T21:00:40"
   },
   "encar:Kia:Ray": {
     "result": null,
@@ -501,11 +501,11 @@
   },
   "charancha:Kia:Ray": {
     "result": null,
-    "resolved_at": "2026-12-13T20:45:06"
+    "resolved_at": "2026-12-20T21:00:41"
   },
   "kbchachacha:Hyundai:IONIQ 5": {
     "result": null,
-    "resolved_at": "2026-12-13T20:45:30"
+    "resolved_at": "2026-12-20T21:01:05"
   },
   "encar:Hyundai:IONIQ 5": {
     "result": null,
@@ -513,7 +513,7 @@
   },
   "charancha:Hyundai:IONIQ 5": {
     "result": null,
-    "resolved_at": "2026-12-13T20:45:31"
+    "resolved_at": "2026-12-20T21:01:06"
   },
   "kbchachacha:Kia:EV9": {
     "result": {
@@ -602,11 +602,11 @@
   },
   "charancha:BYD:SEALION 7": {
     "result": null,
-    "resolved_at": "2026-12-13T20:45:42"
+    "resolved_at": "2026-12-20T21:01:17"
   },
   "kbchachacha:Kia:Sportage": {
     "result": null,
-    "resolved_at": "2026-12-13T20:46:06"
+    "resolved_at": "2026-12-20T21:01:42"
   },
   "encar:Kia:Sportage": {
     "result": null,
@@ -614,7 +614,7 @@
   },
   "charancha:Kia:Sportage": {
     "result": null,
-    "resolved_at": "2026-12-13T20:46:08"
+    "resolved_at": "2026-12-20T21:01:43"
   },
   "encar:Renault:QM6": {
     "result": {
@@ -652,7 +652,7 @@
   },
   "charancha:Chevrolet:Malibu": {
     "result": null,
-    "resolved_at": "2026-12-13T20:46:46"
+    "resolved_at": "2026-12-20T21:02:20"
   },
   "encar:Chevrolet:Spark": {
     "result": null,
@@ -660,7 +660,7 @@
   },
   "charancha:Chevrolet:Spark": {
     "result": null,
-    "resolved_at": "2026-12-13T20:47:11"
+    "resolved_at": "2026-12-20T21:02:45"
   },
   "encar:Chevrolet:Trax": {
     "result": {
@@ -683,11 +683,11 @@
   },
   "charancha:Chevrolet:Trailblazer": {
     "result": null,
-    "resolved_at": "2026-12-13T20:47:42"
+    "resolved_at": "2026-12-20T21:03:15"
   },
   "kbchachacha:Mini:Countryman": {
     "result": null,
-    "resolved_at": "2026-12-13T20:48:07"
+    "resolved_at": "2026-12-20T21:03:40"
   },
   "encar:Mini:Countryman": {
     "result": null,
@@ -695,11 +695,11 @@
   },
   "charancha:Mini:Countryman": {
     "result": null,
-    "resolved_at": "2026-12-13T20:48:08"
+    "resolved_at": "2026-12-20T21:03:40"
   },
   "kbchachacha:Mini:Clubman": {
     "result": null,
-    "resolved_at": "2026-12-13T20:48:32"
+    "resolved_at": "2026-12-20T21:04:05"
   },
   "encar:Mini:Clubman": {
     "result": null,
@@ -707,11 +707,11 @@
   },
   "charancha:Mini:Clubman": {
     "result": null,
-    "resolved_at": "2026-12-13T20:48:33"
+    "resolved_at": "2026-12-20T21:04:06"
   },
   "kbchachacha:Mini:Convertible": {
     "result": null,
-    "resolved_at": "2026-12-13T20:48:58"
+    "resolved_at": "2026-12-20T21:04:31"
   },
   "encar:Mini:Convertible": {
     "result": null,
@@ -719,7 +719,7 @@
   },
   "charancha:Mini:Convertible": {
     "result": null,
-    "resolved_at": "2026-12-13T20:48:58"
+    "resolved_at": "2026-12-20T21:04:32"
   },
   "kbchachacha:Peugeot:3008": {
     "result": {
@@ -861,11 +861,11 @@
   },
   "kbchachacha:Chevrolet:Malibu": {
     "result": null,
-    "resolved_at": "2026-12-13T20:46:44"
+    "resolved_at": "2026-12-20T21:02:19"
   },
   "kbchachacha:Chevrolet:Spark": {
     "result": null,
-    "resolved_at": "2026-12-13T20:47:10"
+    "resolved_at": "2026-12-20T21:02:44"
   },
   "kbchachacha:Chevrolet:Trax": {
     "result": {
@@ -896,7 +896,7 @@
   },
   "kbchachacha:Chevrolet:Trailblazer": {
     "result": null,
-    "resolved_at": "2026-12-13T20:47:41"
+    "resolved_at": "2026-12-20T21:03:14"
   },
   "kbchachacha:Hyundai:Avante": {
     "result": null,

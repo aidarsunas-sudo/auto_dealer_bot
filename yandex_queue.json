@@ -1,32 +1,6 @@
 [
   {
     "car": {
-      "brand": "Chevrolet",
-      "model": "Trax",
-      "trim": "1.2 RS",
-      "external_id": "43250469",
-      "year": 2023,
-      "month": 9,
-      "mileage_km": 38598,
-      "cc": 1198,
-      "hp": 139,
-      "fuel_code": "petrol",
-      "price": 20900000,
-      "specs": "1198 см³, 139 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43250469",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4325/43250469_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43250469_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43250469_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43250469_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-14T11:54:17.087801"
-  },
-  {
-    "car": {
       "brand": "Kia",
       "model": "K3",
       "trim": "1.6",
@@ -232,51 +206,6 @@
       "transmission": "오토"
     },
     "added_at": "2026-12-20T21:08:16.291059"
-  },
-  {
-    "car": {
-      "brand": "",
-      "model": "Audi Q2 35 TFSI",
-      "trim": "",
-      "external_id": "01a18547-8bf4-7c1b-a497-c0b493e91bb1",
-      "year": 2023,
-      "month": 5,
-      "mileage_km": 38795,
-      "cc": 1968,
-      "hp": 150,
-      "fuel_code": "petrol",
-      "price": 33000000,
-      "specs": "1968 см³, 150 л.с.",
-      "url": "https://www.charancha.com/cars/01a18547-8bf4-7c1b-a497-c0b493e91bb1",
-      "source": "charancha",
-      "photos": [
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-24f5-7cd9-a109-c9c5da3de6e9.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-24f9-703f-b552-aa8d425f3b69.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-24fd-7080-8e75-5f61b23dd1b9.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2501-7f63-a9aa-d69667e98ce2.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2505-7e9c-b8d9-bb10e75081c5.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2509-762b-ba28-c72773460aa0.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-250d-779c-ae15-c2380ee937c2.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2511-727f-9481-25fc1b64f8e9.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2515-785d-a855-07b20fbafd3a.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2519-738d-baca-85cca7157e07.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-251d-79ca-bef0-f5ba7275098a.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2521-7aff-9ed6-aaaec854863d.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2525-7c72-ae49-a687aef3310b.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2529-781c-84ac-f083af421ed7.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-252d-72a4-9e9f-36401c5d52df.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2531-7f3c-9645-454c8a0793a2.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2534-7a6c-9929-fad3b46771b5.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2539-7b1f-adf2-365dce3f65fd.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-253d-78f3-9493-b1e2cb0f5cc9.jpg",
-        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a18547-2541-7275-b5e3-f81ef4d68405.jpg"
-      ],
-      "transmission": "자동",
-      "is_accident": true,
-      "is_seizure": null,
-      "color": "흰색"
-    },
-    "added_at": "2026-12-22T05:45:30.597202"
   },
   {
     "car": {

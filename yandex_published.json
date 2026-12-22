@@ -1,5 +1,5 @@
 {
-  "last_sent_at": "2026-12-20T16:42:04.566898",
+  "last_sent_at": "2026-12-22T22:48:55.209005",
   "history": [
     {
       "brand": "Kia",
@@ -300,6 +300,11 @@
       "brand": "Hyundai",
       "model": "Sonata",
       "sent_at": "2026-12-20T16:42:04.566898"
+    },
+    {
+      "brand": "",
+      "model": "Audi Q2 35 TFSI",
+      "sent_at": "2026-12-22T22:48:55.209005"
     }
   ]
 }

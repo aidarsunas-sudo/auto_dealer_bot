@@ -21183,7 +21183,9 @@
   },
   "https://fem.encar.com/cars/detail/43327785": {
     "first_seen": "2026-12-10T18:49:30",
-    "posted_at": null
+    "posted_at": "2026-12-23T04:22:17",
+    "brand": "Kia",
+    "model": "K3"
   },
   "https://fem.encar.com/cars/detail/43318558": {
     "first_seen": "2026-12-10T18:49:30",
@@ -21283,7 +21285,9 @@
   },
   "https://fem.encar.com/cars/detail/43315577": {
     "first_seen": "2026-12-10T18:49:30",
-    "posted_at": null
+    "posted_at": "2026-12-23T04:22:36",
+    "brand": "Hyundai",
+    "model": "Sonata"
   },
   "https://fem.encar.com/cars/detail/43317614": {
     "first_seen": "2026-12-10T18:49:30",

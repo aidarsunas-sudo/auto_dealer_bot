@@ -251,5 +251,57 @@
       "color": "회색"
     },
     "added_at": "2026-12-22T05:46:33.198736"
+  },
+  {
+    "car": {
+      "brand": "Kia",
+      "model": "K3",
+      "trim": "1.6",
+      "external_id": "43327785",
+      "year": 2022,
+      "month": 3,
+      "mileage_km": 36513,
+      "cc": 1598,
+      "hp": 123,
+      "fuel_code": "petrol",
+      "price": 12500000,
+      "specs": "1598 см³, 123 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43327785",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4332/43327785_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43327785_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43327785_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43327785_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "added_at": "2026-12-23T04:22:17.541222"
+  },
+  {
+    "car": {
+      "brand": "Hyundai",
+      "model": "Sonata",
+      "trim": "2.0",
+      "external_id": "43315577",
+      "year": 2023,
+      "month": 11,
+      "mileage_km": 28656,
+      "cc": 1999,
+      "hp": 160,
+      "fuel_code": "petrol",
+      "price": 21500000,
+      "specs": "1999 см³, 160 л.с.",
+      "url": "https://fem.encar.com/cars/detail/43315577",
+      "source": "encar",
+      "photos": [
+        "https://ci.encar.com/carpicture01/pic4331/43315577_001.jpg",
+        "https://ci.encar.com/carpicture01/pic4331/43315577_003.jpg",
+        "https://ci.encar.com/carpicture01/pic4331/43315577_004.jpg",
+        "https://ci.encar.com/carpicture01/pic4331/43315577_007.jpg"
+      ],
+      "transmission": "오토"
+    },
+    "added_at": "2026-12-23T04:22:36.032483"
   }
 ]

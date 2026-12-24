@@ -22045,6 +22045,12 @@
   },
   "https://www.charancha.com/cars/01a138f9-02ec-7443-bf33-480ce71a9ad0": {
     "first_seen": "2026-12-23T22:38:54",
+    "posted_at": "2026-12-24T13:05:02",
+    "brand": "",
+    "model": "Hyundai Avante Hybrid 1.6 G+E"
+  },
+  "https://www.charancha.com/cars/01a18b19-3fac-75c2-b7e2-8901504e90fe": {
+    "first_seen": "2026-12-24T13:03:34",
     "posted_at": null
   }
 }

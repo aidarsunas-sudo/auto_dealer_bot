@@ -303,5 +303,50 @@
       "transmission": "오토"
     },
     "added_at": "2026-12-23T04:22:36.032483"
+  },
+  {
+    "car": {
+      "brand": "",
+      "model": "Hyundai Avante Hybrid 1.6 G+E",
+      "trim": "",
+      "external_id": "01a138f9-02ec-7443-bf33-480ce71a9ad0",
+      "year": 2023,
+      "month": 9,
+      "mileage_km": 13380,
+      "cc": 1580,
+      "hp": 141,
+      "fuel_code": "hybrid_p",
+      "price": 23400000,
+      "specs": "1580 см³, 141 л.с.",
+      "url": "https://www.charancha.com/cars/01a138f9-02ec-7443-bf33-480ce71a9ad0",
+      "source": "charancha",
+      "photos": [
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bbc-7d45-a991-174f6000abce.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bc2-773c-8c46-63a3b9360ec7.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bc7-7efe-9d11-aa8a61050c9f.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bcc-7197-a86f-5d38c8ba4e21.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bd0-7fc5-be7b-b779329b8c4e.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bd6-76c1-a395-0e58c7687951.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bdb-7409-9092-0b677099d713.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bdf-7974-8d91-c41787adb4b3.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3be4-7ac9-9474-a36d091a706c.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3be8-71bc-940e-9d267ce082aa.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bed-70e0-97a0-ff4006592fa4.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bf2-76db-9228-2b286bc9fd55.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bf7-7e11-9f73-573e366bf47f.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3bfb-7611-84d9-0711f0109c2e.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3c00-7d23-8534-d4379394694c.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3c06-7304-9ecb-737347758933.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3c0a-73e5-912e-68b66e9c8edf.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3c0f-72ea-8d1a-6936e86292db.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3c15-71a9-8ecf-93feaf2c337f.jpg",
+        "https://cdn.charancha.com/thumbnails/uploads/carimg/xxlarge/2026/01a138f8-3c1a-770c-a587-8e5654df6ec4.jpg"
+      ],
+      "transmission": "자동",
+      "is_accident": false,
+      "is_seizure": null,
+      "color": "회색"
+    },
+    "added_at": "2026-12-24T13:05:02.758666"
   }
 ]

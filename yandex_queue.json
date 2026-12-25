@@ -4,84 +4,6 @@
       "brand": "Kia",
       "model": "K3",
       "trim": "1.6",
-      "external_id": "43251436",
-      "year": 2022,
-      "month": 11,
-      "mileage_km": 30405,
-      "cc": 1598,
-      "hp": 123,
-      "fuel_code": "petrol",
-      "price": 16700000,
-      "specs": "1598 см³, 123 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43251436",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4325/43251436_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43251436_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43251436_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43251436_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-16T05:32:24.794307"
-  },
-  {
-    "car": {
-      "brand": "Kia",
-      "model": "K5",
-      "trim": "2.0",
-      "external_id": "43252928",
-      "year": 2023,
-      "month": 10,
-      "mileage_km": 20000,
-      "cc": 1999,
-      "hp": 160,
-      "fuel_code": "petrol",
-      "price": 28500000,
-      "specs": "1999 см³, 160 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43252928",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture05/pic4325/43252928_001.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43252928_003.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43252928_004.jpg",
-        "https://ci.encar.com/carpicture05/pic4325/43252928_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-16T05:32:42.808573"
-  },
-  {
-    "car": {
-      "brand": "Chevrolet",
-      "model": "Trax",
-      "trim": "1.2 ACTIV",
-      "external_id": "43274379",
-      "year": 2023,
-      "month": 6,
-      "mileage_km": 29293,
-      "cc": 1198,
-      "hp": 139,
-      "fuel_code": "petrol",
-      "price": 20100000,
-      "specs": "1198 см³, 139 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43274379",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture07/pic4327/43274379_001.jpg",
-        "https://ci.encar.com/carpicture07/pic4327/43274379_003.jpg",
-        "https://ci.encar.com/carpicture07/pic4327/43274379_004.jpg",
-        "https://ci.encar.com/carpicture07/pic4327/43274379_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-17T04:09:50.101389"
-  },
-  {
-    "car": {
-      "brand": "Kia",
-      "model": "K3",
-      "trim": "1.6",
       "external_id": "43330249",
       "year": 2022,
       "month": 4,
@@ -180,32 +102,6 @@
       "transmission": "오토"
     },
     "added_at": "2026-12-20T16:42:02.234612"
-  },
-  {
-    "car": {
-      "brand": "Chevrolet",
-      "model": "Trax",
-      "trim": "1.2 RS",
-      "external_id": "43306904",
-      "year": 2023,
-      "month": 12,
-      "mileage_km": 33956,
-      "cc": 1198,
-      "hp": 139,
-      "fuel_code": "petrol",
-      "price": 22200000,
-      "specs": "1198 см³, 139 л.с.",
-      "url": "https://fem.encar.com/cars/detail/43306904",
-      "source": "encar",
-      "photos": [
-        "https://ci.encar.com/carpicture10/pic4330/43300503_027.jpg",
-        "https://ci.encar.com/carpicture10/pic4330/43300503_003.jpg",
-        "https://ci.encar.com/carpicture10/pic4330/43300503_004.jpg",
-        "https://ci.encar.com/carpicture10/pic4330/43300503_007.jpg"
-      ],
-      "transmission": "오토"
-    },
-    "added_at": "2026-12-20T21:08:16.291059"
   },
   {
     "car": {

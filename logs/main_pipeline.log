@@ -420284,3 +420284,293 @@ Call log:
 2026-12-27 21:53:55,478 [INFO] Уведомление об ошибке отправлено администратору
 2026-12-27 21:53:55,479 [INFO] yandex_queue: рано — интервал ещё не прошёл
 2026-12-27 21:53:55,479 [INFO] === Готово: опубликовано 0 постов ===
+2026-12-28 04:07:30,595 [INFO] === Запуск main_pipeline ===
+2026-12-28 04:07:31,337 [ERROR] VK_TOKEN не рабочий — публикация в VK в этом прогоне будет проваливаться: VK API photos.getWallUploadServer: ошибка 2222 — API quota exceeded
+2026-12-28 04:07:31,990 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-28 04:07:34,769 [INFO] registry: сверка с каналом за 7 сут.: постов 7, записано 0
+2026-12-28 04:07:35,264 [INFO] Получены свежие курсы ЦБ: EUR=87.60 USD=81.90 KRW(за 1000)=61.20
+2026-12-28 04:07:35,265 [INFO] Режим поиска: both
+2026-12-28 04:07:35,266 [INFO] ── Целевая модель: Audi Q3 (kbchachacha) ──
+2026-12-28 04:07:35,266 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:07:36,405 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:07:36,406 [INFO] kbchachacha: Audi Q3 -> найдено 0 (после фильтров)
+2026-12-28 04:07:36,406 [INFO] ── Целевая модель: Audi Q3 (encar) ──
+2026-12-28 04:07:36,415 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:07:36,732 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-28 04:07:36,734 [INFO] ── Целевая модель: Audi Q3 (charancha) ──
+2026-12-28 04:07:37,374 [INFO] charancha: Audi Q3 -> найдено 1 (после фильтров)
+2026-12-28 04:07:37,375 [INFO] ── Целевая модель: Audi Q3 (onbid) ──
+2026-12-28 04:08:02,956 [ERROR] onbid: страница 1 для Audi Q3: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e71992090>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:08:02,956 [INFO] onbid: Audi Q3 -> найдено 0 (после фильтров)
+2026-12-28 04:08:02,956 [INFO] ── Целевая модель: Volkswagen Tiguan (kbchachacha) ──
+2026-12-28 04:08:02,956 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:08:03,488 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:08:03,488 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:08:04,578 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:08:04,578 [INFO] kbchachacha: Volkswagen Tiguan -> найдено 0 (после фильтров)
+2026-12-28 04:08:04,578 [INFO] ── Целевая модель: Volkswagen Tiguan (encar) ──
+2026-12-28 04:08:04,583 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:08:04,583 [INFO] ── Целевая модель: Volkswagen Tiguan (charancha) ──
+2026-12-28 04:08:05,334 [INFO] charancha: Volkswagen Tiguan -> найдено 0 (после фильтров)
+2026-12-28 04:08:05,335 [INFO] ── Целевая модель: Volkswagen Tiguan (onbid) ──
+2026-12-28 04:08:30,804 [ERROR] onbid: страница 1 для Volkswagen Tiguan: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e716e0bc0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:08:30,804 [INFO] onbid: Volkswagen Tiguan -> найдено 0 (после фильтров)
+2026-12-28 04:08:30,804 [INFO] ── Целевая модель: Kia K3 (kbchachacha) ──
+2026-12-28 04:08:30,804 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:08:31,340 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:08:31,340 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:08:32,428 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:08:32,428 [INFO] kbchachacha: Kia K3 -> найдено 0 (после фильтров)
+2026-12-28 04:08:32,429 [INFO] ── Целевая модель: Kia K3 (encar) ──
+2026-12-28 04:08:32,433 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:08:32,433 [INFO] ── Целевая модель: Kia K3 (charancha) ──
+2026-12-28 04:08:35,369 [INFO] charancha: Kia K3 -> найдено 5 (после фильтров)
+2026-12-28 04:08:35,370 [INFO] ── Целевая модель: Kia K3 (onbid) ──
+2026-12-28 04:09:00,952 [ERROR] onbid: страница 1 для Kia K3: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e71990590>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:09:00,952 [INFO] onbid: Kia K3 -> найдено 0 (после фильтров)
+2026-12-28 04:09:00,952 [INFO] ── Целевая модель: Kia K5 (kbchachacha) ──
+2026-12-28 04:09:00,953 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:02,032 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:02,032 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:03,097 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:03,097 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:04,123 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:04,123 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:05,232 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:05,232 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:06,257 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:06,257 [INFO] kbchachacha: Kia K5 -> найдено 0 (после фильтров)
+2026-12-28 04:09:06,257 [INFO] ── Целевая модель: Kia K5 (encar) ──
+2026-12-28 04:09:06,262 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:09:06,262 [INFO] ── Целевая модель: Kia K5 (charancha) ──
+2026-12-28 04:09:12,432 [INFO] charancha: Kia K5 -> найдено 7 (после фильтров)
+2026-12-28 04:09:12,433 [INFO] ── Целевая модель: Kia K5 (onbid) ──
+2026-12-28 04:09:38,003 [ERROR] onbid: страница 1 для Kia K5: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e71996de0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:09:38,003 [INFO] onbid: Kia K5 -> найдено 0 (после фильтров)
+2026-12-28 04:09:38,004 [INFO] ── Целевая модель: Hyundai Sonata (kbchachacha) ──
+2026-12-28 04:09:38,004 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:39,087 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:39,087 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:39,818 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:39,818 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:40,898 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:40,898 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:41,437 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:41,437 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:42,503 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:42,503 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:09:43,043 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:09:43,043 [INFO] kbchachacha: Hyundai Sonata -> найдено 0 (после фильтров)
+2026-12-28 04:09:43,043 [INFO] ── Целевая модель: Hyundai Sonata (encar) ──
+2026-12-28 04:09:43,048 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:09:43,048 [INFO] ── Целевая модель: Hyundai Sonata (charancha) ──
+2026-12-28 04:09:51,171 [INFO] charancha: Hyundai Sonata -> найдено 5 (после фильтров)
+2026-12-28 04:09:51,172 [INFO] ── Целевая модель: Hyundai Sonata (onbid) ──
+2026-12-28 04:10:16,768 [ERROR] onbid: страница 1 для Hyundai Sonata: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e71a97da0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:10:16,768 [INFO] onbid: Hyundai Sonata -> найдено 0 (после фильтров)
+2026-12-28 04:10:16,768 [INFO] ── Целевая модель: Kia Tasman (kbchachacha) ──
+2026-12-28 04:10:16,768 [INFO] kbchachacha: Kia Tasman -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:10:16,768 [INFO] ── Целевая модель: Kia Tasman (encar) ──
+2026-12-28 04:10:16,773 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:10:16,773 [INFO] ── Целевая модель: Kia Tasman (charancha) ──
+2026-12-28 04:10:16,774 [INFO] ── Целевая модель: Kia Tasman (onbid) ──
+2026-12-28 04:10:41,779 [ERROR] onbid: страница 1 для Kia Tasman: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e716e39b0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:10:41,779 [INFO] onbid: Kia Tasman -> найдено 0 (после фильтров)
+2026-12-28 04:10:41,779 [INFO] ── Целевая модель: Hyundai Venue (kbchachacha) ──
+2026-12-28 04:10:41,780 [INFO] kbchachacha: Hyundai Venue -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:10:41,780 [INFO] ── Целевая модель: Hyundai Venue (encar) ──
+2026-12-28 04:10:41,785 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:10:41,785 [INFO] ── Целевая модель: Hyundai Venue (charancha) ──
+2026-12-28 04:10:41,785 [INFO] ── Целевая модель: Hyundai Venue (onbid) ──
+2026-12-28 04:11:07,395 [ERROR] onbid: страница 1 для Hyundai Venue: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e71992900>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:11:07,395 [INFO] onbid: Hyundai Venue -> найдено 0 (после фильтров)
+2026-12-28 04:11:07,395 [INFO] ── Целевая модель: Hyundai Casper (kbchachacha) ──
+2026-12-28 04:11:07,396 [INFO] kbchachacha: Hyundai Casper -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:11:07,396 [INFO] ── Целевая модель: Hyundai Casper (encar) ──
+2026-12-28 04:11:07,400 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:11:07,401 [INFO] ── Целевая модель: Hyundai Casper (charancha) ──
+2026-12-28 04:11:07,401 [INFO] ── Целевая модель: Hyundai Casper (onbid) ──
+2026-12-28 04:11:33,016 [ERROR] onbid: страница 1 для Hyundai Casper: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e719954f0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:11:33,017 [INFO] onbid: Hyundai Casper -> найдено 0 (после фильтров)
+2026-12-28 04:11:33,017 [INFO] ── Целевая модель: Kia Ray (kbchachacha) ──
+2026-12-28 04:11:33,017 [INFO] kbchachacha: Kia Ray -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:11:33,017 [INFO] ── Целевая модель: Kia Ray (encar) ──
+2026-12-28 04:11:33,022 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:11:33,022 [INFO] ── Целевая модель: Kia Ray (charancha) ──
+2026-12-28 04:11:33,022 [INFO] ── Целевая модель: Kia Ray (onbid) ──
+2026-12-28 04:11:58,601 [ERROR] onbid: страница 1 для Kia Ray: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e7198f440>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:11:58,601 [INFO] onbid: Kia Ray -> найдено 0 (после фильтров)
+2026-12-28 04:11:58,601 [INFO] ── Целевая модель: Hyundai IONIQ 5 (kbchachacha) ──
+2026-12-28 04:11:58,602 [INFO] kbchachacha: Hyundai IONIQ 5 -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:11:58,602 [INFO] ── Целевая модель: Hyundai IONIQ 5 (encar) ──
+2026-12-28 04:11:58,606 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:11:58,607 [INFO] ── Целевая модель: Hyundai IONIQ 5 (charancha) ──
+2026-12-28 04:11:58,607 [INFO] ── Целевая модель: Hyundai IONIQ 5 (onbid) ──
+2026-12-28 04:12:23,993 [ERROR] onbid: страница 1 для Hyundai IONIQ 5: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e7197bf80>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:12:23,994 [INFO] onbid: Hyundai IONIQ 5 -> найдено 0 (после фильтров)
+2026-12-28 04:12:23,994 [INFO] ── Целевая модель: Kia EV9 (kbchachacha) ──
+2026-12-28 04:12:23,994 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:12:25,085 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:12:25,085 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:12:25,639 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:12:25,640 [INFO] kbchachacha: Kia EV9 -> найдено 0 (после фильтров)
+2026-12-28 04:12:25,640 [INFO] ── Целевая модель: Kia EV9 (encar) ──
+2026-12-28 04:12:25,644 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:12:25,645 [INFO] ── Целевая модель: Kia EV9 (charancha) ──
+2026-12-28 04:12:26,269 [INFO] charancha: Kia EV9 -> найдено 1 (после фильтров)
+2026-12-28 04:12:26,270 [INFO] ── Целевая модель: Kia EV9 (onbid) ──
+2026-12-28 04:12:51,873 [ERROR] onbid: страница 1 для Kia EV9: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e739579e0>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:12:51,873 [INFO] onbid: Kia EV9 -> найдено 0 (после фильтров)
+2026-12-28 04:12:51,873 [INFO] ── Целевая модель: Genesis GV60 (kbchachacha) ──
+2026-12-28 04:12:51,873 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:12:53,006 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:12:53,006 [INFO] kbchachacha: Genesis GV60 -> найдено 0 (после фильтров)
+2026-12-28 04:12:53,007 [INFO] ── Целевая модель: Genesis GV60 (encar) ──
+2026-12-28 04:12:53,011 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:12:53,011 [INFO] ── Целевая модель: Genesis GV60 (charancha) ──
+2026-12-28 04:12:53,642 [INFO] charancha: Genesis GV60 -> найдено 1 (после фильтров)
+2026-12-28 04:12:53,643 [INFO] ── Целевая модель: Genesis GV60 (onbid) ──
+2026-12-28 04:13:18,658 [ERROR] onbid: страница 1 для Genesis GV60: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e71995580>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:13:18,659 [INFO] onbid: Genesis GV60 -> найдено 0 (после фильтров)
+2026-12-28 04:13:18,659 [INFO] ── Целевая модель: BYD SEALION 7 (kbchachacha) ──
+2026-12-28 04:13:18,659 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:13:19,725 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:13:19,726 [INFO] kbchachacha: BYD SEALION 7 -> найдено 0 (после фильтров)
+2026-12-28 04:13:19,726 [INFO] ── Целевая модель: BYD SEALION 7 (encar) ──
+2026-12-28 04:13:19,730 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:13:19,731 [INFO] ── Целевая модель: BYD SEALION 7 (charancha) ──
+2026-12-28 04:13:19,731 [INFO] ── Целевая модель: BYD SEALION 7 (onbid) ──
+2026-12-28 04:13:45,300 [ERROR] onbid: страница 1 для BYD SEALION 7: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e71992c90>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:13:45,300 [INFO] onbid: BYD SEALION 7 -> найдено 0 (после фильтров)
+2026-12-28 04:13:45,300 [INFO] ── Целевая модель: Kia Sportage (kbchachacha) ──
+2026-12-28 04:13:45,301 [INFO] kbchachacha: Kia Sportage -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:13:45,301 [INFO] ── Целевая модель: Kia Sportage (encar) ──
+2026-12-28 04:13:45,306 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:13:45,306 [INFO] ── Целевая модель: Kia Sportage (charancha) ──
+2026-12-28 04:13:45,306 [INFO] ── Целевая модель: Kia Sportage (onbid) ──
+2026-12-28 04:14:10,719 [ERROR] onbid: страница 1 для Kia Sportage: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e71978350>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:14:10,719 [INFO] onbid: Kia Sportage -> найдено 0 (после фильтров)
+2026-12-28 04:14:10,719 [INFO] ── Целевая модель: Renault QM6 (kbchachacha) ──
+2026-12-28 04:14:10,719 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:14:11,281 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:14:11,281 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:14:12,396 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:14:12,396 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:14:13,527 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:14:13,528 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:14:14,638 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:14:14,638 [INFO] kbchachacha: Renault QM6 -> найдено 0 (после фильтров)
+2026-12-28 04:14:14,638 [INFO] ── Целевая модель: Renault QM6 (encar) ──
+2026-12-28 04:14:14,643 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:14:14,643 [INFO] ── Целевая модель: Renault QM6 (charancha) ──
+2026-12-28 04:14:17,656 [INFO] charancha: Renault QM6 -> найдено 3 (после фильтров)
+2026-12-28 04:14:17,657 [INFO] ── Целевая модель: Renault QM6 (onbid) ──
+2026-12-28 04:14:43,250 [ERROR] onbid: страница 1 для Renault QM6: HTTPSConnectionPool(host='www.onbid.co.kr', port=443): Max retries exceeded with url: /op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtVhcClg.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.onbid.co.kr', port=443) at 0x7f0e7198c530>, 'Connection to www.onbid.co.kr timed out. (connect timeout=25)'))
+2026-12-28 04:14:43,251 [INFO] onbid: Renault QM6 -> найдено 0 (после фильтров)
+2026-12-28 04:14:43,251 [INFO] ── Целевая модель: Renault SM6 (kbchachacha) ──
+2026-12-28 04:14:43,251 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:14:44,370 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:14:44,370 [INFO] kbchachacha: Renault SM6 -> найдено 0 (после фильтров)
+2026-12-28 04:14:44,370 [INFO] ── Целевая модель: Renault SM6 (encar) ──
+2026-12-28 04:14:44,375 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:14:44,375 [INFO] ── Целевая модель: Renault SM6 (charancha) ──
+2026-12-28 04:14:46,120 [INFO] charancha: Renault SM6 -> найдено 2 (после фильтров)
+2026-12-28 04:14:46,121 [INFO] ── Целевая модель: Renault SM6 (onbid) ──
+2026-12-28 04:15:00,269 [INFO] onbid: Renault SM6 -> найдено 0 (после фильтров)
+2026-12-28 04:15:00,270 [INFO] ── Целевая модель: Chevrolet Malibu (kbchachacha) ──
+2026-12-28 04:15:00,270 [INFO] kbchachacha: Chevrolet Malibu -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:15:00,270 [INFO] ── Целевая модель: Chevrolet Malibu (encar) ──
+2026-12-28 04:15:00,275 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:15:00,276 [INFO] ── Целевая модель: Chevrolet Malibu (charancha) ──
+2026-12-28 04:15:00,276 [INFO] ── Целевая модель: Chevrolet Malibu (onbid) ──
+2026-12-28 04:15:03,103 [INFO] onbid: Chevrolet Malibu -> найдено 0 (после фильтров)
+2026-12-28 04:15:03,104 [INFO] ── Целевая модель: Chevrolet Spark (kbchachacha) ──
+2026-12-28 04:15:03,104 [INFO] kbchachacha: Chevrolet Spark -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:15:03,104 [INFO] ── Целевая модель: Chevrolet Spark (encar) ──
+2026-12-28 04:15:03,109 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:15:03,109 [INFO] ── Целевая модель: Chevrolet Spark (charancha) ──
+2026-12-28 04:15:03,109 [INFO] ── Целевая модель: Chevrolet Spark (onbid) ──
+2026-12-28 04:15:05,858 [INFO] onbid: Chevrolet Spark -> найдено 0 (после фильтров)
+2026-12-28 04:15:05,859 [INFO] ── Целевая модель: Chevrolet Trax (kbchachacha) ──
+2026-12-28 04:15:05,859 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:15:06,863 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:15:06,863 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:15:07,950 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:15:07,950 [INFO] kbchachacha: Chevrolet Trax -> найдено 0 (после фильтров)
+2026-12-28 04:15:07,950 [INFO] ── Целевая модель: Chevrolet Trax (encar) ──
+2026-12-28 04:15:07,955 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:15:07,955 [INFO] ── Целевая модель: Chevrolet Trax (charancha) ──
+2026-12-28 04:15:08,753 [INFO] charancha: Chevrolet Trax -> найдено 0 (после фильтров)
+2026-12-28 04:15:08,754 [INFO] ── Целевая модель: Chevrolet Trax (onbid) ──
+2026-12-28 04:15:11,202 [INFO] onbid: Chevrolet Trax -> найдено 0 (после фильтров)
+2026-12-28 04:15:11,203 [INFO] ── Целевая модель: Chevrolet Trailblazer (kbchachacha) ──
+2026-12-28 04:15:11,203 [INFO] kbchachacha: Chevrolet Trailblazer -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:15:11,203 [INFO] ── Целевая модель: Chevrolet Trailblazer (encar) ──
+2026-12-28 04:15:11,218 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:15:11,218 [INFO] ── Целевая модель: Chevrolet Trailblazer (charancha) ──
+2026-12-28 04:15:11,219 [INFO] ── Целевая модель: Chevrolet Trailblazer (onbid) ──
+2026-12-28 04:15:13,978 [INFO] onbid: Chevrolet Trailblazer -> найдено 0 (после фильтров)
+2026-12-28 04:15:13,979 [INFO] ── Целевая модель: Mini Countryman (kbchachacha) ──
+2026-12-28 04:15:13,980 [INFO] kbchachacha: Mini Countryman -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:15:13,980 [INFO] ── Целевая модель: Mini Countryman (encar) ──
+2026-12-28 04:15:13,984 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:15:13,985 [INFO] ── Целевая модель: Mini Countryman (charancha) ──
+2026-12-28 04:15:13,985 [INFO] ── Целевая модель: Mini Countryman (onbid) ──
+2026-12-28 04:15:18,204 [INFO] onbid: Mini Countryman -> найдено 0 (после фильтров)
+2026-12-28 04:15:18,205 [INFO] ── Целевая модель: Mini Clubman (kbchachacha) ──
+2026-12-28 04:15:18,205 [INFO] kbchachacha: Mini Clubman -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:15:18,205 [INFO] ── Целевая модель: Mini Clubman (encar) ──
+2026-12-28 04:15:18,210 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:15:18,210 [INFO] ── Целевая модель: Mini Clubman (charancha) ──
+2026-12-28 04:15:18,210 [INFO] ── Целевая модель: Mini Clubman (onbid) ──
+2026-12-28 04:15:20,666 [INFO] onbid: Mini Clubman -> найдено 0 (после фильтров)
+2026-12-28 04:15:20,667 [INFO] ── Целевая модель: Mini Convertible (kbchachacha) ──
+2026-12-28 04:15:20,667 [INFO] kbchachacha: Mini Convertible -> найдено 0 (резолвинг марки/модели не удался, см. WARNING выше)
+2026-12-28 04:15:20,667 [INFO] ── Целевая модель: Mini Convertible (encar) ──
+2026-12-28 04:15:20,672 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:15:20,672 [INFO] ── Целевая модель: Mini Convertible (charancha) ──
+2026-12-28 04:15:20,673 [INFO] ── Целевая модель: Mini Convertible (onbid) ──
+2026-12-28 04:15:23,506 [INFO] onbid: Mini Convertible -> найдено 0 (после фильтров)
+2026-12-28 04:15:23,507 [INFO] ── Целевая модель: Peugeot 3008 (kbchachacha) ──
+2026-12-28 04:15:23,508 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:15:24,612 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:15:24,612 [INFO] kbchachacha: Peugeot 3008 -> найдено 0 (после фильтров)
+2026-12-28 04:15:24,612 [INFO] ── Целевая модель: Peugeot 3008 (encar) ──
+2026-12-28 04:15:24,617 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:15:24,617 [INFO] ── Целевая модель: Peugeot 3008 (charancha) ──
+2026-12-28 04:15:25,264 [INFO] charancha: Peugeot 3008 -> найдено 0 (после фильтров)
+2026-12-28 04:15:25,265 [INFO] ── Целевая модель: Peugeot 3008 (onbid) ──
+2026-12-28 04:15:28,061 [INFO] onbid: Peugeot 3008 -> найдено 0 (после фильтров)
+2026-12-28 04:15:28,062 [INFO] ── Целевая модель: Peugeot 5008 (kbchachacha) ──
+2026-12-28 04:15:28,062 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:15:29,133 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:15:29,133 [INFO] kbchachacha: Peugeot 5008 -> найдено 0 (после фильтров)
+2026-12-28 04:15:29,133 [INFO] ── Целевая модель: Peugeot 5008 (encar) ──
+2026-12-28 04:15:29,138 [WARNING] ⚠️ Encar: снимок устарел (возраст 40 ч, предел 36 ч) — Encar в этом прогоне пропущен. Проверьте задачу сборщика на компьютере владельца.
+2026-12-28 04:15:29,138 [INFO] ── Целевая модель: Peugeot 5008 (charancha) ──
+2026-12-28 04:15:29,808 [INFO] charancha: Peugeot 5008 -> найдено 0 (после фильтров)
+2026-12-28 04:15:29,809 [INFO] ── Целевая модель: Peugeot 5008 (onbid) ──
+2026-12-28 04:15:32,346 [INFO] onbid: Peugeot 5008 -> найдено 0 (после фильтров)
+2026-12-28 04:15:32,347 [INFO] filter_year_range (target_collector): отброшено 4 объявлений вне диапазона года 2022-2023 (или без года)
+2026-12-28 04:15:32,348 [INFO] broad_search: сегмент этого прогона — мощнее / бизнес-класс (140-160 л.с.) (3/4)
+2026-12-28 04:15:32,348 [INFO] ── Широкий поиск: kbchachacha (hp в [140, 160]) ──
+2026-12-28 04:15:32,348 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2026-12-28 04:15:33,449 [INFO] Страница 1: пусто, останавливаюсь
+2026-12-28 04:15:33,449 [INFO] kbchachacha (broad): найдено 0 машин с hp в [140, 160]
+2026-12-28 04:15:33,449 [INFO] ── Широкий поиск: encar (hp в [140, 160]) ──
+2026-12-28 04:15:33,449 [INFO] encar: широкий поиск в режиме снимка не поддерживается (снимок собирается по target_models.json) — пропуск
+2026-12-28 04:15:33,449 [INFO] ── Широкий поиск: charancha (hp в [140, 160]) ──
+2026-12-28 04:15:39,043 [INFO] charancha (broad): найдено 0 машин с hp в [140, 160]
+2026-12-28 04:15:39,045 [INFO] ── Широкий поиск: onbid (hp в [140, 160]) ──
+2026-12-28 04:15:54,333 [INFO] onbid (broad): найдено 2 машин с hp в [140, 160]
+2026-12-28 04:15:54,334 [INFO] filter_year_range (broad_collector): отброшено 2 объявлений вне диапазона года 2022-2023 (или без года)
+2026-12-28 04:15:54,334 [WARNING] check_source_health: Источник(и) не дали НИ ОДНОГО объявления за этот прогон main_pipeline.py (targeted+broad суммарно): kbchachacha, encar, onbid. Похоже на 'тихую смерть' резолвера/поиска — см. FINAL_STATE.md про инцидент 2026-07-20 (kbchachacha/charancha молчали неделями незамеченными).
+2026-12-28 04:15:54,733 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-28 04:15:54,751 [INFO] Найдено 21 объявлений, кандидатов на публикацию (новые, не старше 14 дн., пробег до 40000 км, ещё не опубликованные): 1
+2026-12-28 04:15:54,751 [INFO] Пре-фильтр причины отсева: {'missing:hp+fuel_code': 1}
+2026-12-28 04:15:54,751 [WARNING] Пре-фильтр: убраны ВСЕ 1 кандидатов — fallback на исходный список (все провалят валидацию)
+2026-12-28 04:15:55,063 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-28 04:15:55,066 [INFO] lead_post_builder: пропущено (не хватает данных для честного расчёта цены под ключ) — Kia K5
+2026-12-28 04:15:55,381 [INFO] Уведомление об ошибке отправлено администратору
+2026-12-28 04:15:55,382 [INFO] yandex_queue: рано — интервал ещё не прошёл
+2026-12-28 04:15:55,382 [INFO] === Готово: опубликовано 0 постов ===

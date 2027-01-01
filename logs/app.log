@@ -17183,3 +17183,37 @@
 • Renault XM3 (https://www.carnoon.co.kr/newcar/vehicle/10397-110253)
 • б/у авто: {'countryOrder': 2, 'makerCode': 108, 'classCode': 2763, 'carCode': 3123, 'modelCode': 26172, 'regiDay': '2022,2023'}
 2026-12-31 23:24:16,427 [INFO] Уведомление об ошибке отправлено администратору
+2027-01-01 06:21:56,860 [INFO] === Запуск ===
+2027-01-01 06:21:57,312 [INFO] Получены свежие курсы ЦБ: EUR=88.50 USD=83.00 KRW(за 1000)=62.28
+2027-01-01 06:21:57,313 [INFO] ── Проверяю: BMW New X6 ──
+2027-01-01 06:21:57,313 [INFO] Загружаю https://www.carnoon.co.kr/newcar/vehicle/11565 (попытка 1/3)
+2027-01-01 06:21:59,116 [WARNING] На странице https://www.carnoon.co.kr/newcar/vehicle/11565 не нашлось ни одной комплектации. Возможно, изменилась вёрстка сайта, или нужные данные грузятся через JavaScript (тогда requests их не увидит).
+2027-01-01 06:21:59,116 [INFO] Сохранил текст страницы для отладки: debug_last_failed_page.txt
+2027-01-01 06:21:59,116 [WARNING] На странице BMW New X6 ничего не найдено
+2027-01-01 06:21:59,116 [INFO] ── Проверяю: Kia Sportage ──
+2027-01-01 06:21:59,116 [INFO] Загружаю https://www.carnoon.co.kr/newcar/vehicle/11722 (попытка 1/3)
+2027-01-01 06:21:59,504 [WARNING] На странице https://www.carnoon.co.kr/newcar/vehicle/11722 не нашлось ни одной комплектации. Возможно, изменилась вёрстка сайта, или нужные данные грузятся через JavaScript (тогда requests их не увидит).
+2027-01-01 06:21:59,505 [INFO] Сохранил текст страницы для отладки: debug_last_failed_page.txt
+2027-01-01 06:21:59,505 [WARNING] На странице Kia Sportage ничего не найдено
+2027-01-01 06:21:59,505 [INFO] ── Проверяю: Mercedes-Benz GLB-Class ──
+2027-01-01 06:21:59,505 [INFO] Загружаю https://www.carnoon.co.kr/newcar/vehicle/11641 (попытка 1/3)
+2027-01-01 06:21:59,895 [WARNING] На странице https://www.carnoon.co.kr/newcar/vehicle/11641 не нашлось ни одной комплектации. Возможно, изменилась вёрстка сайта, или нужные данные грузятся через JavaScript (тогда requests их не увидит).
+2027-01-01 06:21:59,895 [INFO] Сохранил текст страницы для отладки: debug_last_failed_page.txt
+2027-01-01 06:21:59,896 [WARNING] На странице Mercedes-Benz GLB-Class ничего не найдено
+2027-01-01 06:21:59,896 [INFO] ── Проверяю: Renault XM3 ──
+2027-01-01 06:21:59,896 [INFO] Загружаю https://www.carnoon.co.kr/newcar/vehicle/10397-110253 (попытка 1/3)
+2027-01-01 06:22:00,287 [WARNING] На странице https://www.carnoon.co.kr/newcar/vehicle/10397-110253 не нашлось ни одной комплектации. Возможно, изменилась вёрстка сайта, или нужные данные грузятся через JavaScript (тогда requests их не увидит).
+2027-01-01 06:22:00,288 [INFO] Сохранил текст страницы для отладки: debug_last_failed_page.txt
+2027-01-01 06:22:00,288 [WARNING] На странице Renault XM3 ничего не найдено
+2027-01-01 06:22:00,288 [INFO] ── Проверяю б/у авто: {'countryOrder': 2, 'makerCode': 108, 'classCode': 2763, 'carCode': 3123, 'modelCode': 26172, 'regiDay': '2022,2023'} ──
+2027-01-01 06:22:00,288 [INFO] Загружаю список б/у авто, страница 1 (попытка 1/3)
+2027-01-01 06:22:01,447 [INFO] Страница 1: пусто, останавливаюсь
+2027-01-01 06:22:01,447 [WARNING] По запросу {'countryOrder': 2, 'makerCode': 108, 'classCode': 2763, 'carCode': 3123, 'modelCode': 26172, 'regiDay': '2022,2023'} ничего не найдено
+2027-01-01 06:22:01,447 [INFO] === Готово ===
+2027-01-01 06:22:01,447 [WARNING] Не удалось обработать:
+• BMW New X6 (https://www.carnoon.co.kr/newcar/vehicle/11565)
+• Kia Sportage (https://www.carnoon.co.kr/newcar/vehicle/11722)
+• Mercedes-Benz GLB-Class (https://www.carnoon.co.kr/newcar/vehicle/11641)
+• Renault XM3 (https://www.carnoon.co.kr/newcar/vehicle/10397-110253)
+• б/у авто: {'countryOrder': 2, 'makerCode': 108, 'classCode': 2763, 'carCode': 3123, 'modelCode': 26172, 'regiDay': '2022,2023'}
+2027-01-01 06:22:01,807 [INFO] Уведомление об ошибке отправлено администратору
